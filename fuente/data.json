@@ -134,25 +134,6 @@
  },
  {
   "s": "MUJER",
-  "n": "Opera rouge",
-  "c": 66255,
-  "t": 79506,
-  "notes": "Cereza · Jazmín · Café",
-  "b": "Maison Alhambra",
-  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.117350.avif",
-  "fam": [
-   "Dulces",
-   "Frutales"
-  ],
-  "ing": "",
-  "est": [
-   "Otoño",
-   "Invierno"
-  ],
-  "foto": "117350.avif"
- },
- {
-  "s": "MUJER",
   "n": "Reyna",
   "c": 70794,
   "t": 84953,
@@ -192,8 +173,8 @@
  {
   "s": "MUJER",
   "n": "Yara Moi",
-  "c": 80565,
-  "t": 96678,
+  "c": 80710,
+  "t": 96852,
   "notes": "Durazno · Caramelo · Sándalo",
   "b": "Lattafa",
   "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.80722.avif",
@@ -477,8 +458,8 @@
  {
   "s": "HOMBRE",
   "n": "Atlas",
-  "c": 88380,
-  "t": 106056,
+  "c": 90110,
+  "t": 108132,
   "notes": "Sal marina · Iris · Ámbar gris",
   "b": "Lattafa",
   "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.89765.2x.avif",
@@ -533,8 +514,8 @@
  {
   "s": "HOMBRE",
   "n": "Hawas for Him",
-  "c": 82300,
-  "t": 98760,
+  "c": 82455,
+  "t": 98946,
   "notes": "Manzana · Ciruela · Ámbar gris",
   "b": "Rasasi",
   "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.46890.avif",
@@ -590,8 +571,8 @@
  {
   "s": "HOMBRE",
   "n": "Jean lowe inmortal",
-  "c": 77655,
-  "t": 93186,
+  "c": 77790,
+  "t": 93348,
   "notes": "Pomelo · Jengibre · Ambroxan",
   "b": "Maison Alhambra",
   "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.83666.2x.avif",
@@ -624,25 +605,6 @@
    "Primavera"
   ],
   "foto": "75ebdc3d5316.avif"
- },
- {
-  "s": "HOMBRE",
-  "n": "Salvo Elixir",
-  "c": 77959,
-  "t": 93551,
-  "notes": "Canela · Lavanda · Ámbar",
-  "b": "Maison Alhambra",
-  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.94166.avif",
-  "fam": [
-   "Frescos",
-   "Especiados"
-  ],
-  "ing": "",
-  "est": [
-   "Primavera",
-   "Verano"
-  ],
-  "foto": "94166.avif"
  },
  {
   "s": "HOMBRE",
