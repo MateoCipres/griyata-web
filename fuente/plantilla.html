@@ -385,7 +385,10 @@ body.ficha-on > :is(.topbar,header,.feat,.quiz,.controls,main,.how,.orig,.where,
 .f-brand{font-size:14px;font-weight:500;color:var(--f-soft)}
 .f-head h1{margin:0;font-family:var(--display);font-weight:600;font-size:38px;line-height:1.1;color:var(--cream);outline:none}
 .f-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.f-chip{padding:6px 12px;border-radius:999px;background:var(--f-card);font-size:13px;color:var(--cream)}
+.f-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:13px;color:var(--cream);box-shadow:inset 0 0 0 1px var(--cream)}
+.f-chip.is-line{background:var(--cream);color:var(--wine);font-weight:600}
+.f-chip svg{flex:none}
+.f-chip.e-primavera svg{color:#9fb88c} .f-chip.e-verano svg{color:#e2bb6e} .f-chip.e-otono svg{color:#c99a6e} .f-chip.e-invierno svg{color:#b8cdd9}
 .f-price{padding-top:24px;display:flex;flex-direction:column;gap:4px}
 .f-price-row{display:flex;align-items:baseline;gap:8px}
 .f-price b{font-family:var(--display);font-weight:600;font-size:32px;color:var(--f-hi)}
@@ -1155,7 +1158,6 @@ const relHtml = x => `<a class="f-card" href="?perfume=${x.slug}" data-slug="${x
     <div class="f-card-txt"><b>${esc(x.n)}</b>${x.b ? `<small>${esc(x.b)}</small>` : ""}<span class="num">${fmt(x.c)}</span></div>
   </a>`;
 function fichaHtml(p){
-  const chips = [...seasOf(p), lineName(p.s)];
   const notes = [["Salida",p.sal],["Corazón",p.cor],["Fondo",p.fon]].filter(([,l])=>l && l.length);
   const acc = (p.acc || []).slice(0,5);
   const wa = waHref(p);
@@ -1166,7 +1168,7 @@ function fichaHtml(p){
       <div class="f-head">
         ${p.b ? `<span class="f-brand">${esc(p.b)}</span>` : ""}
         <h1 tabindex="-1">${esc(p.n)}</h1>
-        <div class="f-chips">${chips.map(c=>`<span class="f-chip">${esc(c)}</span>`).join("")}</div>
+        <div class="f-chips"><span class="f-chip is-line">${esc(lineName(p.s))}</span>${seasOf(p).map(e=>`<span class="f-chip e-${norm(e)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SEASON_ICON[e]}</svg>${esc(e)}</span>`).join("")}</div>
       </div>
       <div class="f-price num">
         <div class="f-price-row"><b>${fmt(p.c)}</b><small>contado</small></div>
