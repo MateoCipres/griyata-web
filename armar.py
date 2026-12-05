@@ -1,6 +1,6 @@
 """Arma index.html a partir de fuente/: mete los datos, las fotos y los logos dentro de la página."""
 import json, base64, os, re, html, io, unicodedata
-from PIL import Image
+from PIL import Image, ImageDraw
 
 def b64(p, m):
     return 'data:%s;base64,%s' % (m, base64.b64encode(open(p, 'rb').read()).decode())
@@ -58,7 +58,7 @@ HEAD = """<!doctype html>
 <meta name="twitter:description" content="Perfumes árabes originales. Catálogo con precios y pedidos por WhatsApp.">
 <meta name="twitter:image" content="__SITIO__og.png">
 <meta name="twitter:image:alt" content="Logo de Griyata Parfums sobre fondo bordó">
-<meta name="theme-color" content="#52131e">
+<meta name="theme-color" content="#892325">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 """.replace('__SITIO__', SITIO)
 
@@ -74,7 +74,7 @@ print(len(page) // 1024, 'KB')
 # Las páginas de perfumes que salen del catálogo no se borran: así un link ya compartido sigue andando
 # y la página muestra el aviso de "no disponible".
 DESC_SITIO = 'Perfumes árabes originales. Catálogo con precios y pedidos por WhatsApp.'
-VINO = (0x52, 0x13, 0x1e)
+VINO = (0x89, 0x23, 0x25)
 
 
 def escribir(ruta, contenido):
@@ -93,6 +93,29 @@ def imagen_og(foto):
     salida = io.BytesIO()
     lienzo.save(salida, 'JPEG', quality=86, optimize=True)
     return salida.getvalue()
+
+
+def imagen_sitio():
+    """og.png, la vista previa del link del sitio: el logo en crema sobre el bordó, con el marco fino de siempre"""
+    crema = (0xFF, 0xF9, 0xF2)
+    lienzo = Image.new('RGBA', (1200, 630), VINO + (255,))
+    marco = Image.new('RGBA', (1200, 630), (0, 0, 0, 0))
+    ImageDraw.Draw(marco).rectangle((28, 28, 1171, 601), outline=crema + (70,), width=1)
+    lienzo = Image.alpha_composite(lienzo, marco)
+    logo = Image.open('fuente/logo.png').convert('RGBA')
+    x0, y0, x1, y1 = logo.getchannel('A').getbbox()
+    logo = logo.crop((x0, y0, x1, y1))
+    escala = 795 / logo.width
+    logo = logo.resize((round(logo.width * escala), round(logo.height * escala)), Image.LANCZOS)
+    pintado = Image.new('RGBA', logo.size, crema + (255,))
+    pintado.putalpha(logo.getchannel('A'))
+    lienzo.alpha_composite(pintado, ((1200 - logo.width) // 2, (630 - logo.height) // 2))
+    salida = io.BytesIO()
+    lienzo.convert('RGB').save(salida, 'PNG', optimize=True)
+    return salida.getvalue()
+
+
+escribir('og.png', imagen_sitio())
 
 
 FICHA = """<!doctype html>
@@ -119,10 +142,10 @@ FICHA = """<!doctype html>
 <meta name="twitter:title" content="__TITULO__">
 <meta name="twitter:description" content="__DESC__">
 <meta name="twitter:image" content="__SITIO____IMG__">
-<meta name="theme-color" content="#52131e">
+<meta name="theme-color" content="#892325">
 <meta http-equiv="refresh" content="0; url=../?perfume=__SLUG__">
 <script>location.replace("../?perfume=__SLUG__")</script>
-<style>body{margin:0;padding:24px;background:#100406;color:#f3d9b4;font-family:Montserrat,Arial,sans-serif}a{color:#f3d9b4}</style>
+<style>body{margin:0;padding:24px;background:#250202;color:#FFF9F2;font-family:Montserrat,Arial,sans-serif}a{color:#FFF9F2}</style>
 </head>
 <body><p><a href="../?perfume=__SLUG__">__NOMBRE__</a></p></body>
 </html>

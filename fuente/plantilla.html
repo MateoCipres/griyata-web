@@ -6,9 +6,10 @@
 <style>
 /* Layout: one dark world in three colours. Near-black page, wine for emphasis surfaces, cream for type and the actions that matter. Surfaces sit on hairlines, not shadows. */
 :root{
-  --bg:#100406; --surface:#1a080b; --well:#241013; --line:#3a131a; --line-hi:#5a2630;
-  --wine:#52131e; --cream:#f3d9b4;
-  --ink:#f3d9b4; --muted:#c4ae8f; --accent:#f3d9b4; --accent-ink:#52131e;
+  --bg:#250202; --surface:#320506; --well:#3e0809; --line:#5a1416; --line-hi:#892325;
+  --wine:#892325; --cream:#FFF9F2;
+  --ink:#FFF9F2; --muted:#FFCAD0; --accent:#FFF9F2; --accent-ink:#892325;
+  --buy:#e70221; --buy-hover:#d4001c; /* card "Pedir" and quiz "Empezar" only */
   --face:"Montserrat","Avenir Next","Segoe UI",system-ui,sans-serif;
   --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --logo:url(__LOGO__); /* embedded once, shared by the big logo and the small one in the search bar */
@@ -59,7 +60,7 @@ header{background:var(--wine)}
 .shine{position:absolute;inset:0;overflow:hidden;pointer-events:none;
   -webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
 .shine::before{content:"";position:absolute;top:-10%;bottom:-10%;left:0;width:35%;
-  background:linear-gradient(90deg,transparent,rgb(252 246 238 / 0.95) 50%,transparent);transform:translateX(-120%) skewX(-20deg)}
+  background:linear-gradient(90deg,transparent,rgb(255 249 242 / 0.95) 50%,transparent);transform:translateX(-120%) skewX(-20deg)}
 .shine.go::before{animation:sweep 1200ms cubic-bezier(0.4,0,0.2,1)}
 @keyframes sweep{from{transform:translateX(-120%) skewX(-20deg)}to{transform:translateX(320%) skewX(-20deg)}}
 .intro{margin:0;max-width:44ch;color:var(--muted);font-size:clamp(15px,1.4vw,17px)}
@@ -185,6 +186,7 @@ main{padding-block:12px 64px}
 .wa{display:flex;align-items:center;justify-content:center;gap:8px;height:44px;border-radius:var(--r-pill);background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-hi);
   font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;transition:box-shadow 160ms ease,transform 160ms var(--ease-out),background-color 160ms ease,color 160ms ease}
 .wa:active{transform:scale(0.96)}
+.card .wa,#quizStart{background:var(--buy);color:var(--cream);box-shadow:none}
 @media (hover:hover) and (pointer:fine){
   .card:hover .well img,.fitem:hover .well img{transform:scale(1.05)}
   .wa:hover{color:var(--wine);background:var(--cream);box-shadow:none}
@@ -192,7 +194,8 @@ main{padding-block:12px 64px}
   .seg button[aria-pressed="true"]:hover{color:var(--wine)}
   .chip:hover{box-shadow:inset 0 0 0 1px var(--muted)}
   .btn:hover{box-shadow:inset 0 0 0 1px var(--muted)}
-  .btn.primary:hover{background:#fbe8cb}
+  .btn.primary:hover{background:#ffffff}
+  .card .wa:hover,#quizStart:hover{background:var(--buy-hover);color:var(--cream);box-shadow:none}
 }
 .empty{text-align:center;color:var(--muted);padding:56px 0 0;max-width:40ch;margin:0 auto}
 
@@ -289,7 +292,7 @@ footer{padding-block:24px 104px}
 .pay-chip{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:var(--r-pill);box-shadow:inset 0 0 0 1px var(--line-hi);font-size:14px;font-weight:600}
 
 /* "Nuevo": a small static label on the photo for perfumes that came in during the last 15 days */
-.new{position:absolute;z-index:2;padding:3px 9px;border-radius:var(--r-pill);background:var(--wine);color:var(--cream);box-shadow:inset 0 0 0 1px rgb(243 217 180 / 0.45);
+.new{position:absolute;z-index:2;padding:3px 9px;border-radius:var(--r-pill);background:var(--wine);color:var(--cream);box-shadow:inset 0 0 0 1px rgb(255 249 242 / 0.45);
   font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;line-height:1.4;pointer-events:none}
 .card > .new{top:22px;left:22px}
 .fitem{position:relative}
@@ -299,11 +302,11 @@ footer{padding-block:24px 104px}
    Muted tones checked against the wine and the photo well (all above 5:1); a dark brown fell to 2.5:1 on the wine,
    hence the toasted one for autumn */
 .seas{position:absolute;z-index:2;display:grid;gap:6px;pointer-events:none}
-.ses{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgb(16 4 6 / 0.55);pointer-events:auto}
+.ses{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgb(37 2 2 / 0.55);pointer-events:auto}
 .ses.e-primavera{color:#9fb88c} .ses.e-verano{color:#e2bb6e} .ses.e-otono{color:#c99a6e} .ses.e-invierno{color:#b8cdd9}
 .card > .seas{top:20px;right:20px}
 .fitem > .seas{top:4px;right:14px}
-.fitem > .seas .ses{background:rgb(16 4 6 / 0.35)}
+.fitem > .seas .ses{background:rgb(37 2 2 / 0.35)}
 
 /* motion: one easing, 200–600 ms, only transform and opacity.
    Scroll reveals only hide things once the script has added .js-anim to <html>,
@@ -368,16 +371,16 @@ footer{padding-block:24px 104px}
 /* ficha de perfume (?perfume=<slug>): colores, tamaños y espacios del mockup aprobado (mockup-ficha.html).
    Mientras está abierta, el resto de la página se oculta. En pantallas anchas la foto queda a la izquierda. */
 body.ficha-on > :is(.topbar,header,.feat,.quiz,.controls,main,.how,.orig,.where,.faq,footer,.fab){display:none}
-.ficha{--f-card:#2a0b12;--f-soft:#dcbd93;--f-hi:#fcf6ee;--f-text:#e8d3b6;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--cream);line-height:normal}
+.ficha{--f-card:#3e0809;--f-soft:#FFCAD0;--f-hi:#FFF9F2;--f-text:#f6e6e3;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--cream);line-height:normal}
 .ficha[hidden]{display:none}
 .f-top{background:var(--wine)}
 .f-top-in{height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .f-back{display:flex;align-items:center;gap:6px;min-height:44px;font-size:14px;font-weight:500;color:var(--cream);text-decoration:none}
 .f-logo{flex:none;display:block;width:92px;height:36px;background:var(--cream);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
 .f-body{padding-top:20px;animation:rise 300ms var(--ease-out)}
-.f-photo{position:relative;height:380px;border-radius:14px;background:var(--f-card);border:1px solid rgb(243 217 180 / 0.18);display:grid;place-items:center;overflow:hidden}
+.f-photo{position:relative;height:380px;border-radius:14px;background:var(--f-card);border:1px solid rgb(255 249 242 / 0.18);display:grid;place-items:center;overflow:hidden}
 .f-photo img{position:absolute;inset:7%;width:86%;height:86%;object-fit:contain}
-.f-photo.no-photo{font-size:13px;color:rgb(243 217 180 / 0.75)}
+.f-photo.no-photo{font-size:13px;color:rgb(255 249 242 / 0.75)}
 .f-head{padding-top:24px;display:flex;flex-direction:column;gap:6px}
 .f-brand{font-size:14px;font-weight:500;color:var(--f-soft)}
 .f-head h1{margin:0;font-family:var(--display);font-weight:600;font-size:38px;line-height:1.1;color:var(--cream);outline:none}
@@ -411,7 +414,7 @@ body.ficha-on > :is(.topbar,header,.feat,.quiz,.controls,main,.how,.orig,.where,
 .f-rel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .f-card{text-decoration:none;border-radius:12px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column;transition:transform 160ms var(--ease-out)}
 .f-card:active{transform:scale(0.98)}
-.f-card-img{position:relative;height:150px;background:var(--f-card);display:grid;place-items:center;font-size:12px;color:rgb(243 217 180 / 0.75)}
+.f-card-img{position:relative;height:150px;background:var(--f-card);display:grid;place-items:center;font-size:12px;color:rgb(255 249 242 / 0.75)}
 .f-card-img img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain}
 .f-card-txt{padding:10px 12px 14px;display:flex;flex-direction:column;gap:2px}
 .f-card b{font-family:var(--display);font-weight:600;font-size:16px;color:var(--cream)}
@@ -435,8 +438,8 @@ body.ficha-on > :is(.topbar,header,.feat,.quiz,.controls,main,.how,.orig,.where,
 .ficha.has-bar .f-rel{padding-bottom:calc(32px + 68px + env(safe-area-inset-bottom,0px))}
 @media (max-width:359px){.f-bar .f-wa-long{display:none}.f-bar .f-wa-short{display:inline}}
 @media (hover:hover) and (pointer:fine){
-  .f-wa:hover{background:#fbe8cb}
-  .f-share:hover,.f-all:hover{background:rgb(243 217 180 / 0.08)}
+  .f-wa:hover{background:#ffffff}
+  .f-share:hover,.f-all:hover{background:rgb(255 249 242 / 0.08)}
   .f-back:hover{color:var(--f-hi)}
   .f-card:hover{transform:translateY(-3px)}
 }
@@ -1132,7 +1135,7 @@ const homeUrl = () => location.pathname;
 const jump = y => window.scrollTo({top:y, behavior:"instant"});
 // "Canela, Nuez moscada" → "Canela, nuez moscada", as in the mockup
 const noteList = l => l.map((x,k)=>k ? x.charAt(0).toLowerCase() + x.slice(1) : x).join(", ");
-const ACC_W = [100,86,72,58,44], ACC_C = ["#f3d9b4","#dcbd93","#b88a5f","#a3505e","#7a2a38"];
+const ACC_W = [100,86,72,58,44], ACC_C = ["#FFF9F2","#FFCAD0","#e8707c","#c0393e","#892325"];
 const BACK_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>`;
 const WA_LINE = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>`;
 const SHARE_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v6a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/></svg>`;
