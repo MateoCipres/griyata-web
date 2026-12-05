@@ -19,6 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Instalar Pillow (arma la imagen de vista previa de cada perfume)
+        run: python3 -m pip install --quiet "pillow>=11.3"
+
       - name: Leer la planilla y armar la página
         run: |
           python3 actualizar.py

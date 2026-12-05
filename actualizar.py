@@ -88,15 +88,29 @@ def fecha(celda, nombre):
     return '%04d-%02d-%02d' % (a, mes, d)
 
 
-# ---------- hoja Fotos: nombre → link, notas, marca, familia, fecha de ingreso, estación ----------
+def lista(celda):
+    """'Canela, Nuez moscada' → ['Canela', 'Nuez moscada'] (sin vacíos ni repetidos, respeta lo escrito)"""
+    vistas = []
+    for x in (celda or '').replace(';', ',').split(','):
+        x = x.strip()
+        if x and x not in vistas:
+            vistas.append(x)
+    return vistas
+
+
+# ---------- hoja Fotos: nombre → link, notas, marca, familia, fecha de ingreso, estación,
+#            notas de salida, corazón y fondo, descripción y acordes (columnas H a L) ----------
 fotos = {}
 for fila in leer_csv(CONFIG['fotos_csv'])[1:]:
-    fila += [''] * (7 - len(fila))
-    nombre, link, notas, marca, familia, ingreso, estacion = (x.strip() for x in fila[:7])
+    fila += [''] * (12 - len(fila))
+    (nombre, link, notas, marca, familia, ingreso, estacion,
+     salida, corazon, fondo, descripcion, acordes) = (x.strip() for x in fila[:12])
     if nombre:
         fotos[nombre.lower()] = {'link': link, 'notas': notas, 'marca': marca,
                                  'familia': familias(familia), 'ingreso': fecha(ingreso, nombre),
-                                 'estacion': estaciones(estacion, nombre)}
+                                 'estacion': estaciones(estacion, nombre),
+                                 'salida': lista(salida), 'corazon': lista(corazon), 'fondo': lista(fondo),
+                                 'descripcion': descripcion, 'acordes': lista(acordes)[:5]}
 
 # ---------- hoja Catálogo: líneas y perfumes disponibles ----------
 perfumes, linea = [], None
@@ -114,7 +128,9 @@ for fila in leer_csv(CONFIG['catalogo_csv']):
                      'notes': fila[4].strip() or extra.get('notas', ''),
                      'b': extra.get('marca', ''), 'img': extra.get('link', ''),
                      'fam': extra.get('familia', []), 'ing': extra.get('ingreso', ''),
-                     'est': extra.get('estacion', [])})
+                     'est': extra.get('estacion', []),
+                     'sal': extra.get('salida', []), 'cor': extra.get('corazon', []), 'fon': extra.get('fondo', []),
+                     'desc': extra.get('descripcion', ''), 'acc': extra.get('acordes', [])})
 
 if len(perfumes) < 3:
     sys.exit('La planilla trajo %d perfumes; parece un error, no actualizo nada.' % len(perfumes))

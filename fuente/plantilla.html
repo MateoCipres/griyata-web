@@ -6,9 +6,10 @@
 <style>
 /* Layout: one dark world in three colours. Near-black page, wine for emphasis surfaces, cream for type and the actions that matter. Surfaces sit on hairlines, not shadows. */
 :root{
-  --bg:#100406; --surface:#1a080b; --well:#241013; --line:#3a131a; --line-hi:#5a2630;
-  --wine:#52131e; --cream:#f3d9b4;
-  --ink:#f3d9b4; --muted:#c4ae8f; --accent:#f3d9b4; --accent-ink:#52131e;
+  --bg:#250202; --surface:#320506; --well:#3e0809; --line:#5a1416; --line-hi:#892325;
+  --wine:#892325; --cream:#FFF9F2;
+  --ink:#FFF9F2; --muted:#FFCAD0; --accent:#FFF9F2; --accent-ink:#892325;
+  --buy:#e70221; --buy-hover:#d4001c; /* card "Pedir" and quiz "Empezar" only */
   --face:"Montserrat","Avenir Next","Segoe UI",system-ui,sans-serif;
   --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --logo:url(__LOGO__); /* embedded once, shared by the big logo and the small one in the search bar */
@@ -59,7 +60,7 @@ header{background:var(--wine)}
 .shine{position:absolute;inset:0;overflow:hidden;pointer-events:none;
   -webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
 .shine::before{content:"";position:absolute;top:-10%;bottom:-10%;left:0;width:35%;
-  background:linear-gradient(90deg,transparent,rgb(252 246 238 / 0.95) 50%,transparent);transform:translateX(-120%) skewX(-20deg)}
+  background:linear-gradient(90deg,transparent,rgb(255 249 242 / 0.95) 50%,transparent);transform:translateX(-120%) skewX(-20deg)}
 .shine.go::before{animation:sweep 1200ms cubic-bezier(0.4,0,0.2,1)}
 @keyframes sweep{from{transform:translateX(-120%) skewX(-20deg)}to{transform:translateX(320%) skewX(-20deg)}}
 .intro{margin:0;max-width:44ch;color:var(--muted);font-size:clamp(15px,1.4vw,17px)}
@@ -164,31 +165,13 @@ main{padding-block:12px 64px}
 .group h2 span{font-family:var(--face);font-size:14px;font-weight:500;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:24px}
 .card{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--out);padding:14px 14px 16px;display:flex;flex-direction:column;gap:12px;min-width:0}
-.well{border:0;padding:0;width:100%;cursor:zoom-in;border-radius:var(--r-md);background:var(--well);aspect-ratio:1/1;max-width:100%;display:grid;place-items:center;overflow:hidden;
+.well{border:0;padding:0;width:100%;cursor:pointer;color:inherit;text-decoration:none;border-radius:var(--r-md);background:var(--well);aspect-ratio:1/1;max-width:100%;display:grid;place-items:center;overflow:hidden;
   transition:transform 160ms var(--ease-out)}
 .well:active{transform:scale(0.98)}
-.well.no-photo{cursor:default;color:var(--muted);font-size:13px;font-weight:500}
-.well.no-photo:active{transform:none}
+.well.no-photo{color:var(--muted);font-size:13px;font-weight:500}
+.card[data-slug],.fitem[data-slug]{cursor:pointer}
 .well:focus-visible{outline:2px solid var(--cream);outline-offset:4px}
 
-/* zoom: a modal, so it scales from the centre */
-.zoom{border:0;padding:0;background:var(--surface);color:var(--ink);border-radius:var(--r-lg);box-shadow:var(--out),var(--float);width:min(94vw,760px);max-width:none;max-height:none;height:min(92svh,980px);overflow:hidden;
-  opacity:1;transform:none;transition:opacity 220ms var(--ease-out),transform 220ms var(--ease-out),overlay 220ms allow-discrete,display 220ms allow-discrete}
-@starting-style{.zoom[open]{opacity:0;transform:scale(0.95)}}
-.zoom.closing{opacity:0;transform:scale(0.97);transition-duration:150ms}
-.zoom::backdrop{background:rgb(8 2 3 / 0.78)}
-.zoom-in{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:16px;padding:16px}
-.zoom-img{border-radius:var(--r-md);background:var(--well);display:grid;place-items:center;min-height:0;overflow:hidden;cursor:zoom-out}
-.zoom-img img{width:auto;height:94%;max-width:94%;object-fit:contain}
-.zoom-info{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 20px;padding:4px 6px 6px}
-.zoom-info h2{margin:0 0 4px;font-family:var(--display);font-size:clamp(24px,3vw,32px);font-weight:600;line-height:1.15}
-.zoom-info p{margin:0 0 12px;color:var(--muted);font-size:14px}
-.zoom-info .wa{padding:0 22px}
-.zoom-info .cuotas{margin:4px 0 0}
-.zoom-close{position:absolute;top:26px;right:26px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);box-shadow:var(--out-sm);display:grid;place-items:center;cursor:pointer;
-  transition:background-color 160ms ease,transform 160ms var(--ease-out)}
-.zoom-close:active{transform:scale(0.95)}
-body:has(.zoom[open]){overflow:hidden}
 .well img{width:72%;height:82%;object-fit:contain;transition:transform 300ms var(--ease-out)}
 .card h3{margin:0;font-size:16px;font-weight:600;line-height:1.3;text-wrap:balance}
 .notes{margin:-6px 0 0;color:var(--muted);font-size:13.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -203,6 +186,7 @@ body:has(.zoom[open]){overflow:hidden}
 .wa{display:flex;align-items:center;justify-content:center;gap:8px;height:44px;border-radius:var(--r-pill);background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-hi);
   font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;transition:box-shadow 160ms ease,transform 160ms var(--ease-out),background-color 160ms ease,color 160ms ease}
 .wa:active{transform:scale(0.96)}
+.card .wa,#quizStart{background:var(--buy);color:var(--cream);box-shadow:none}
 @media (hover:hover) and (pointer:fine){
   .card:hover .well img,.fitem:hover .well img{transform:scale(1.05)}
   .wa:hover{color:var(--wine);background:var(--cream);box-shadow:none}
@@ -210,7 +194,8 @@ body:has(.zoom[open]){overflow:hidden}
   .seg button[aria-pressed="true"]:hover{color:var(--wine)}
   .chip:hover{box-shadow:inset 0 0 0 1px var(--muted)}
   .btn:hover{box-shadow:inset 0 0 0 1px var(--muted)}
-  .btn.primary:hover{background:#fbe8cb}
+  .btn.primary:hover{background:#ffffff}
+  .card .wa:hover,#quizStart:hover{background:var(--buy-hover);color:var(--cream);box-shadow:none}
 }
 .empty{text-align:center;color:var(--muted);padding:56px 0 0;max-width:40ch;margin:0 auto}
 
@@ -219,7 +204,7 @@ footer{padding-block:24px 104px}
 .where,.orig,.faq{padding-block:24px 40px}
 .where > h2,.orig > h2,.faq > h2,.how > h2{margin:0 0 22px;text-align:center;font-family:var(--display);font-size:clamp(28px,3vw,36px);font-weight:600;text-wrap:balance}
 /* sections reached from the top links stop just below the sticky search bar (its height is measured by JS) */
-#originales,#ubicacion,#preguntas,#comprar{scroll-margin-top:calc(var(--controls-h,90px) + 12px)}
+#originales,#ubicacion,#preguntas,#comprar,#list{scroll-margin-top:calc(var(--controls-h,90px) + 12px)}
 
 /* originality: one surface, a row per brand split by hairlines */
 .orig-box,.faq-list{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--out);max-width:880px;margin:0 auto}
@@ -307,7 +292,7 @@ footer{padding-block:24px 104px}
 .pay-chip{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:var(--r-pill);box-shadow:inset 0 0 0 1px var(--line-hi);font-size:14px;font-weight:600}
 
 /* "Nuevo": a small static label on the photo for perfumes that came in during the last 15 days */
-.new{position:absolute;z-index:2;padding:3px 9px;border-radius:var(--r-pill);background:var(--wine);color:var(--cream);box-shadow:inset 0 0 0 1px rgb(243 217 180 / 0.45);
+.new{position:absolute;z-index:2;padding:3px 9px;border-radius:var(--r-pill);background:var(--wine);color:var(--cream);box-shadow:inset 0 0 0 1px rgb(255 249 242 / 0.45);
   font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;line-height:1.4;pointer-events:none}
 .card > .new{top:22px;left:22px}
 .fitem{position:relative}
@@ -317,11 +302,11 @@ footer{padding-block:24px 104px}
    Muted tones checked against the wine and the photo well (all above 5:1); a dark brown fell to 2.5:1 on the wine,
    hence the toasted one for autumn */
 .seas{position:absolute;z-index:2;display:grid;gap:6px;pointer-events:none}
-.ses{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgb(16 4 6 / 0.55);pointer-events:auto}
+.ses{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgb(37 2 2 / 0.55);pointer-events:auto}
 .ses.e-primavera{color:#9fb88c} .ses.e-verano{color:#e2bb6e} .ses.e-otono{color:#c99a6e} .ses.e-invierno{color:#b8cdd9}
 .card > .seas{top:20px;right:20px}
 .fitem > .seas{top:4px;right:14px}
-.fitem > .seas .ses{background:rgb(16 4 6 / 0.35)}
+.fitem > .seas .ses{background:rgb(37 2 2 / 0.35)}
 
 /* motion: one easing, 200–600 ms, only transform and opacity.
    Scroll reveals only hide things once the script has added .js-anim to <html>,
@@ -383,6 +368,96 @@ footer{padding-block:24px 104px}
   .fbuy:hover svg{transform:rotate(-8deg) scale(1.08)}
 }
 
+/* ficha de perfume (?perfume=<slug>): colores, tamaños y espacios del mockup aprobado (mockup-ficha.html).
+   Mientras está abierta, el resto de la página se oculta. En pantallas anchas la foto queda a la izquierda. */
+body.ficha-on > :is(.topbar,header,.feat,.quiz,.controls,main,.how,.orig,.where,.faq,footer,.fab){display:none}
+.ficha{--f-card:#3e0809;--f-soft:#FFCAD0;--f-hi:#FFF9F2;--f-text:#f6e6e3;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--cream);line-height:normal}
+.ficha[hidden]{display:none}
+.f-top{background:var(--wine)}
+.f-top-in{height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.f-back{display:flex;align-items:center;gap:6px;min-height:44px;font-size:14px;font-weight:500;color:var(--cream);text-decoration:none}
+.f-logo{flex:none;display:block;width:92px;height:36px;background:var(--cream);-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+.f-body{padding-top:20px;animation:rise 300ms var(--ease-out)}
+.f-photo{position:relative;height:380px;border-radius:14px;background:var(--f-card);border:1px solid rgb(255 249 242 / 0.18);display:grid;place-items:center;overflow:hidden}
+.f-photo img{position:absolute;inset:7%;width:86%;height:86%;object-fit:contain}
+.f-photo.no-photo{font-size:13px;color:rgb(255 249 242 / 0.75)}
+.f-head{padding-top:24px;display:flex;flex-direction:column;gap:6px}
+.f-brand{font-size:14px;font-weight:500;color:var(--f-soft)}
+.f-head h1{margin:0;font-family:var(--display);font-weight:600;font-size:38px;line-height:1.1;color:var(--cream);outline:none}
+.f-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.f-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:13px;color:var(--cream);box-shadow:inset 0 0 0 1px var(--cream)}
+.f-chip.is-line{background:var(--cream);color:var(--wine);font-weight:600}
+.f-chip svg{flex:none}
+.f-chip.e-primavera svg{color:#9fb88c} .f-chip.e-verano svg{color:#e2bb6e} .f-chip.e-otono svg{color:#c99a6e} .f-chip.e-invierno svg{color:#b8cdd9}
+.f-price{padding-top:24px;display:flex;flex-direction:column;gap:4px}
+.f-price-row{display:flex;align-items:baseline;gap:8px}
+.f-price b{font-family:var(--display);font-weight:600;font-size:32px;color:var(--f-hi)}
+.f-price small{font-size:14px;color:var(--f-soft)}
+.f-cuotas{font-size:15px;color:var(--cream)}
+.f-actions{padding-top:20px;display:flex;flex-direction:column;gap:10px}
+.f-wa{height:54px;border-radius:999px;background:var(--cream);color:var(--wine);display:flex;align-items:center;justify-content:center;gap:10px;font-size:16px;font-weight:600;text-decoration:none;transition:transform 160ms var(--ease-out),background-color 160ms ease}
+.f-wa:active,.f-share:active,.f-all:active{transform:scale(0.97)}
+.f-share,.f-all{height:50px;border-radius:999px;border:1px solid var(--cream);background:transparent;color:var(--cream);display:flex;align-items:center;justify-content:center;gap:10px;font-size:15px;font-weight:500;text-decoration:none;cursor:pointer;transition:transform 160ms var(--ease-out),background-color 160ms ease}
+#fShareTx{transition:opacity 120ms ease}
+.f-share.swap #fShareTx{opacity:0}
+.f-sec{padding-top:32px;display:flex;flex-direction:column;gap:10px}
+.f-sec h2,.f-rel h2{margin:0;font-family:var(--display);font-weight:600;font-size:24px;color:var(--cream)}
+.f-sec p{margin:0;font-size:15px;line-height:1.6;color:var(--f-text)}
+.f-notes{gap:18px}
+.f-note{display:flex;flex-direction:column;gap:4px}
+.f-note span{font-size:13px;font-weight:600;color:var(--f-soft)}
+.f-sec .f-note p{font-size:15px;line-height:1.5;color:var(--cream)}
+.f-acc{gap:12px}
+.f-acc h2{margin-bottom:4px}
+.f-bars{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center}
+.f-bars span{font-size:14px;color:var(--cream)}
+.f-bars i{display:block;height:22px;border-radius:4px}
+.f-rel{margin-top:40px;padding:32px 0;background:var(--wine);flex-grow:1}
+.f-rel-in{display:flex;flex-direction:column;gap:16px}
+.f-rel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.f-card{text-decoration:none;border-radius:12px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column;transition:transform 160ms var(--ease-out)}
+.f-card:active{transform:scale(0.98)}
+.f-card-img{position:relative;height:150px;background:var(--f-card);display:grid;place-items:center;font-size:12px;color:rgb(255 249 242 / 0.75)}
+.f-card-img img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain}
+.f-card-txt{padding:10px 12px 14px;display:flex;flex-direction:column;gap:2px}
+.f-card b{font-family:var(--display);font-weight:600;font-size:16px;color:var(--cream)}
+.f-card small{font-size:12px;color:var(--f-soft)}
+.f-card .num{margin-top:6px;font-size:14px;font-weight:600;color:var(--f-hi)}
+.f-all{margin-top:8px}
+.f-gone{padding-top:48px;padding-bottom:48px;display:flex;flex-direction:column;gap:24px;animation:rise 300ms var(--ease-out)}
+.f-gone h1{margin:0;font-family:var(--display);font-weight:600;font-size:32px;line-height:1.15;outline:none}
+.f-gone .f-wa{align-self:flex-start;padding:0 32px}
+/* barra de compra fija (solo teléfono): aparece cuando el botón de WhatsApp de arriba sale de la pantalla */
+.f-bar{position:fixed;z-index:6;left:0;right:0;bottom:0;background:var(--bg);box-shadow:0 -12px 28px -10px rgb(0 0 0 / 0.8);
+  padding:10px max(16px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  display:flex;align-items:center;gap:12px;transform:translateY(110%);visibility:hidden;
+  transition:transform 250ms var(--ease-out),visibility 0s linear 250ms}
+.f-bar.on{transform:none;visibility:visible;transition:transform 250ms var(--ease-out),visibility 0s}
+.f-bar-price{flex:none;display:flex;flex-direction:column;gap:2px}
+.f-bar-price b{font-family:var(--display);font-weight:600;font-size:22px;line-height:1.1;color:var(--f-hi)}
+.f-bar-price small{font-size:12px;color:var(--f-soft)}
+.f-bar .f-wa{flex:1;min-width:0;height:48px;font-size:15px;gap:8px}
+.f-wa-short{display:none}
+.ficha.has-bar .f-rel{padding-bottom:calc(32px + 68px + env(safe-area-inset-bottom,0px))}
+@media (max-width:359px){.f-bar .f-wa-long{display:none}.f-bar .f-wa-short{display:inline}}
+@media (hover:hover) and (pointer:fine){
+  .f-wa:hover{background:#ffffff}
+  .f-share:hover,.f-all:hover{background:rgb(255 249 242 / 0.08)}
+  .f-back:hover{color:var(--f-hi)}
+  .f-card:hover{transform:translateY(-3px)}
+}
+@media (min-width:900px){
+  .f-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;padding-top:40px}
+  .f-photo{position:sticky;top:24px;height:min(600px,calc(100svh - 48px))}
+  .f-head{padding-top:0}
+  .f-actions{max-width:420px}
+  .f-rel-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .f-card-img{height:220px}
+  .f-all{align-self:center;padding:0 40px}
+  .f-bar{display:none}
+  .ficha.has-bar .f-rel{padding-bottom:32px}
+}
+
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.shine{display:none}}
 @media (max-width:560px){
   .topnav{gap:16px}
@@ -418,10 +493,6 @@ footer{padding-block:24px 104px}
   .cuotas{font-size:12.5px}
   .wa{height:40px;font-size:13px;gap:6px}
   .wa svg{width:18px;height:18px}
-  .zoom{width:100vw;height:100svh;border-radius:0}
-  .zoom-in{padding:max(12px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
-  .zoom-close{top:max(22px,calc(env(safe-area-inset-top,0px) + 10px));right:max(22px,calc(env(safe-area-inset-right,0px) + 10px))}
-  .zoom-info .wa{width:100%}
   .where-box{grid-template-columns:1fr;padding:10px}
   .map,.map iframe{min-height:280px}
   .where-info{padding:8px 8px 10px}
@@ -513,16 +584,7 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
 
 <main class="wrap" id="list"></main>
 
-<dialog class="zoom" id="zoom" aria-labelledby="zName">
-  <div class="zoom-in">
-    <div class="zoom-img" id="zImgWrap"><img id="zImg" src="__FIRST_IMG__" alt=""></div>
-    <div class="zoom-info">
-      <div><h2 id="zName"></h2><p id="zNotes"></p><div id="zPrice"></div></div>
-      <a class="wa" id="zWa" href="#" target="_blank" rel="noopener"></a>
-    </div>
-  </div>
-  <button class="zoom-close" id="zClose" type="button" aria-label="Cerrar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-</dialog>
+<section class="ficha" id="ficha" aria-label="Ficha del perfume" hidden></section>
 
 <section class="how wrap" id="comprar" aria-labelledby="how-title">
   <h2 id="how-title" data-reveal>Cómo comprar</h2>
@@ -755,9 +817,10 @@ new IntersectionObserver(([e])=>document.body.classList.toggle("scrolled", !e.is
 
 // one price on the card: cash, plus the card plan as 3 equal instalments
 const priceHtml = p => `<div class="price num"><b>${fmt(p.c)}</b><small>contado</small></div>${p.t ? `<p class="cuotas num">3 cuotas sin interés de <span>${cuota(p)}</span></p>` : ""}`;
+// the photo is the card's link to its ficha (keyboard and screen readers); a tap anywhere else on the card opens it too
 const wellHtml = p => IMGS[p.i]
-  ? `<button class="well" type="button" data-i="${p.i}" aria-label="Ver ${esc(p.n)} más grande"><img src="${IMGS[p.i]}" alt="Frasco de ${esc(p.n)}" loading="lazy"></button>`
-  : `<div class="well no-photo">Foto próximamente</div>`;
+  ? `<a class="well" href="?perfume=${p.slug}" aria-label="Ver ${esc(p.n)}"><img src="${IMGS[p.i]}" alt="Frasco de ${esc(p.n)}" loading="lazy"></a>`
+  : `<a class="well no-photo" href="?perfume=${p.slug}" aria-label="Ver ${esc(p.n)}">Foto próximamente</a>`;
 // "Nuevo": the Fecha de ingreso is 15 days old or less, counted on the visitor's own date, so the label goes away
 // on time even if the page is not rebuilt. An empty or future date shows nothing.
 const DAY = 864e5, today = new Date(); today.setHours(0,0,0,0);
@@ -772,7 +835,7 @@ const SEASON_ICON = {
 };
 const seasHtml = p => seasOf(p).length ? `<span class="seas">${seasOf(p).map(e=>`<span class="ses e-${norm(e)}" role="img" title="${e}" aria-label="${e}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SEASON_ICON[e]}</svg></span>`).join("")}</span>` : "";
 function cardHtml(p){
-  return `<article class="card">
+  return `<article class="card" data-slug="${p.slug}">
     ${newHtml(p)}${seasHtml(p)}${wellHtml(p)}
     ${p.b?`<p class="brand-line">${esc(p.b)}</p>`:""}
     <h3>${esc(p.n)}${isNew(p) ? `<span class="sr"> (nuevo)</span>` : ""}</h3>
@@ -794,8 +857,8 @@ const featHtml = (p, k, copy) => {
   const main = copy === 1, skip = main ? "" : ' tabindex="-1"';
   // only the first bottles of the main copy rise in one after another; everything else is simply visible
   const reveal = main && k < 6 ? ` data-reveal style="--d:${k*70}ms"` : "";
-  return `<article class="fitem"${reveal}${main ? "" : ' aria-hidden="true"'}>
-    ${newHtml(p)}${seasHtml(p)}${wellHtml(p).replace('<button class="well"', `<button class="well"${skip}`)}
+  return `<article class="fitem" data-slug="${p.slug}"${reveal}${main ? "" : ' aria-hidden="true"'}>
+    ${newHtml(p)}${seasHtml(p)}${wellHtml(p).replace('<a class="well', `<a${skip} class="well`)}
     <p class="brand-line">${esc(p.b||"")}</p>
     <h3>${esc(p.n)}</h3>
     <div class="fprice">${priceHtml(p)}</div>
@@ -816,7 +879,7 @@ function drift(t){
   const dt = Math.min(t - (last || t), 50) / 1000; last = t;
   const sl = track.scrollLeft;
   if(Math.abs(sl - lastSet) > 1){ pos = lastSet = sl; resumeAt = t + RESUME; return; }   // the visitor moved it
-  if(touching || hovering || focused || t < resumeAt || document.hidden || zoom.open) return;
+  if(touching || hovering || focused || t < resumeAt || document.hidden) return;
   const w = setW(); if(!w) return;
   if(pos < w || pos >= 2*w) pos = w + (((pos - w) % w) + w) % w;   // fold back into the main copy: same picture, no visible jump
   pos += SPEED * dt;
@@ -923,28 +986,6 @@ function render(){
 }
 $("q").addEventListener("input", render);
 
-const zoom = $("zoom");
-function openZoom(i){
-  const p = DATA.find(x=>x.i===i);
-  $("zImg").src = IMGS[p.i]; $("zImg").alt = "Frasco de " + p.n;
-  $("zName").textContent = p.n;
-  $("zNotes").textContent = (p.notes||"").split("·").map(x=>x.trim()).join(", ");
-  $("zPrice").innerHTML = priceHtml(p);
-  $("zWa").href = waHref(p); $("zWa").innerHTML = WA_ICON + "Pedir por WhatsApp"; $("zWa").dataset.n = p.n;
-  zoom.classList.remove("closing");
-  zoom.showModal();
-}
-function closeZoom(){
-  if(!zoom.open) return;
-  if(matchMedia("(prefers-reduced-motion: reduce)").matches){ zoom.close(); return; }
-  zoom.classList.add("closing");
-  setTimeout(()=>{ zoom.close(); zoom.classList.remove("closing"); }, 150);
-}
-[$("list"), track, $("quizBody")].forEach(el=>el.addEventListener("click", e=>{ const w = e.target.closest(".well[data-i]"); if(w) openZoom(+w.dataset.i); }));
-$("zClose").addEventListener("click", closeZoom);
-$("zImgWrap").addEventListener("click", closeZoom);
-zoom.addEventListener("click", e=>{ if(e.target === zoom) closeZoom(); });
-zoom.addEventListener("cancel", e=>{ e.preventDefault(); closeZoom(); });
 $("copy").addEventListener("click", async e=>{
   const b = e.currentTarget;
   // fade the label out, swap it, fade back in; the tick shows only while it says "Copiado"
@@ -961,7 +1002,7 @@ $("copy").addEventListener("click", async e=>{
 new ResizeObserver(()=>document.documentElement.style.setProperty("--controls-h", $("controls").offsetHeight + "px")).observe($("controls"));
 
 // floating WhatsApp button: steps aside while the catalogue is behind it (every card there has its own WhatsApp button),
-// while the carousel's row of "Comprar" links is behind it, while the filter panel is open and while a perfume is enlarged.
+// while the carousel's row of "Comprar" links is behind it and while the filter panel is open (a ficha hides it with CSS).
 // "Behind it" = an IntersectionObserver whose box is shrunk to the button's corner. Watching the whole catalogue (not each
 // card's button) means one fade out when the catalogue arrives and one fade in when it leaves: no blinking row by row.
 const FAB_RETURN = 300;   // ms the corner must stay clear before the button comes back
@@ -969,7 +1010,7 @@ const fab = $("fab"), under = new Set();
 let fabIO = null, fabT = 0;
 function fabSync(){
   clearTimeout(fabT);
-  if(under.size || panel.dataset.open === "true" || zoom.open) fab.classList.add("off");
+  if(under.size || panel.dataset.open === "true") fab.classList.add("off");
   else fabT = setTimeout(()=>fab.classList.remove("off"), fab.classList.contains("off") ? FAB_RETURN : 0);
 }
 function fabWatch(){
@@ -984,7 +1025,6 @@ function fabWatch(){
 }
 fabWatch();
 new MutationObserver(fabSync).observe(panel, {attributeFilter:["data-open"]});
-new MutationObserver(fabSync).observe(zoom, {attributeFilter:["open"]});
 let fabRT = 0;
 addEventListener("resize", ()=>{ clearTimeout(fabRT); fabRT = setTimeout(fabWatch, 150); });
 
@@ -1077,12 +1117,169 @@ document.fonts && document.fonts.ready.then(fitNav);
 
 // visitas (GoatCounter, no cookies): each tap on a buy button is an event named after where it was and the perfume
 document.addEventListener("click", e=>{
-  const a = e.target.closest("a.wa, a.fbuy, #fab");
+  const a = e.target.closest("a.wa, a.fbuy, a.f-wa[data-n], #fab");
   if(!a || !window.goatcounter || !window.goatcounter.count) return;
   const where = a.id === "fab" ? "whatsapp-flotante" : a.classList.contains("fbuy") ? "carrusel"
-    : a.id === "zWa" ? "ficha" : a.closest("#aroma") ? "cuestionario" : "catalogo";
+    : a.classList.contains("f-wa") ? (a.closest("#fBar") ? "ficha-barra" : "ficha") : a.closest("#aroma") ? "cuestionario" : "catalogo";
   window.goatcounter.count({path: a.dataset.n ? `${where}: ${a.dataset.n}` : where, title: a.dataset.n || "Botón flotante de WhatsApp", event: true});
 });
+
+// ficha de perfume, ported from peonia-bags (Store.tsx + ProductView.tsx) to plain JS.
+// ?perfume=<slug> hides the rest of the page and shows the ficha. History entries:
+//   catalogue: {cat:true, y}                 y = scroll position to come back to
+//   ficha:     {ficha, depth, fromCat}       depth = fichas opened in a row since the catalogue entry
+// "Volver al catálogo" goes back through history when the visitor came from the catalogue, so the phone's own
+// back button and this one land in the same place; opened from a shared link, it goes to the home page instead.
+const ficha = $("ficha"), BASE_TITLE = document.title;
+if("scrollRestoration" in history) history.scrollRestoration = "manual";
+const bySlug = s => DATA.find(p=>p.slug===s);
+const slugInUrl = () => new URLSearchParams(location.search).get("perfume");
+const homeUrl = () => location.pathname;
+const jump = y => window.scrollTo({top:y, behavior:"instant"});
+// "Canela, Nuez moscada" → "Canela, nuez moscada", as in the mockup
+const noteList = l => l.map((x,k)=>k ? x.charAt(0).toLowerCase() + x.slice(1) : x).join(", ");
+const ACC_W = [100,86,72,58,44], ACC_C = ["#FFF9F2","#FFCAD0","#e8707c","#c0393e","#892325"];
+const BACK_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>`;
+const WA_LINE = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>`;
+const SHARE_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v6a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/></svg>`;
+const fichaTop = () => `<div class="f-top"><div class="wrap f-top-in"><a class="f-back" href="./" data-back>${BACK_ICON}Volver al catálogo</a><span class="f-logo" role="img" aria-label="Griyata Parfums"></span></div></div>`;
+
+// 4 perfumes: most families in common first (the main family counts a little more), then the same line,
+// then the ones with a photo, then the closest price
+function related(p){
+  const fam = famOf(p);
+  const pts = x => famOf(x).filter(f=>fam.includes(f)).length + (fam.length && famOf(x)[0] === fam[0] ? 0.5 : 0);
+  return DATA.filter(x=>x !== p).map(x=>[x, pts(x)])
+    .sort((a,b)=>b[1]-a[1] || (b[0].s===p.s) - (a[0].s===p.s) || !!IMGS[b[0].i] - !!IMGS[a[0].i] || Math.abs(a[0].c-p.c) - Math.abs(b[0].c-p.c))
+    .slice(0,4).map(([x])=>x);
+}
+const relHtml = x => `<a class="f-card" href="?perfume=${x.slug}" data-slug="${x.slug}">
+    <div class="f-card-img">${IMGS[x.i] ? `<img src="${IMGS[x.i]}" alt="" loading="lazy">` : "Foto próximamente"}</div>
+    <div class="f-card-txt"><b>${esc(x.n)}</b>${x.b ? `<small>${esc(x.b)}</small>` : ""}<span class="num">${fmt(x.c)}</span></div>
+  </a>`;
+function fichaHtml(p){
+  const notes = [["Salida",p.sal],["Corazón",p.cor],["Fondo",p.fon]].filter(([,l])=>l && l.length);
+  const acc = (p.acc || []).slice(0,5);
+  const wa = waHref(p);
+  return `${fichaTop()}
+  <div class="wrap f-body">
+    <div class="f-photo${IMGS[p.i] ? "" : " no-photo"}">${IMGS[p.i] ? `<img src="${IMGS[p.i]}" alt="Frasco de ${esc(p.n)}">` : "Foto próximamente"}</div>
+    <div class="f-info">
+      <div class="f-head">
+        ${p.b ? `<span class="f-brand">${esc(p.b)}</span>` : ""}
+        <h1 tabindex="-1">${esc(p.n)}</h1>
+        <div class="f-chips"><span class="f-chip is-line">${esc(lineName(p.s))}</span>${seasOf(p).map(e=>`<span class="f-chip e-${norm(e)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SEASON_ICON[e]}</svg>${esc(e)}</span>`).join("")}</div>
+      </div>
+      <div class="f-price num">
+        <div class="f-price-row"><b>${fmt(p.c)}</b><small>contado</small></div>
+        ${p.t ? `<span class="f-cuotas">3 cuotas sin interés de ${cuota(p)}</span>` : ""}
+      </div>
+      <div class="f-actions">
+        <a class="f-wa" id="fWa" href="${wa}" target="_blank" rel="noopener" data-n="${esc(p.n)}">${WA_LINE}Comprar por WhatsApp</a>
+        <button class="f-share" id="fShare" type="button">${SHARE_ICON}<span id="fShareTx">Compartir</span></button>
+      </div>
+      ${p.desc ? `<section class="f-sec"><h2>Descripción</h2><p>${esc(p.desc)}</p></section>` : ""}
+      ${notes.length ? `<section class="f-sec f-notes"><h2>Notas</h2>${notes.map(([t,l])=>`<div class="f-note"><span>${t}</span><p>${esc(noteList(l))}</p></div>`).join("")}</section>` : ""}
+      ${acc.length ? `<section class="f-sec f-acc"><h2>Acordes principales</h2><div class="f-bars">${acc.map((a,k)=>`<span>${esc(a)}</span><i style="width:${ACC_W[k]}%;background:${ACC_C[k]}" aria-hidden="true"></i>`).join("")}</div></section>` : ""}
+    </div>
+  </div>
+  <section class="f-rel" aria-labelledby="fRelTitle"><div class="wrap f-rel-in">
+    <h2 id="fRelTitle">También te podrían gustar</h2>
+    <div class="f-rel-grid">${related(p).map(relHtml).join("")}</div>
+    <a class="f-all" href="./" data-home>Ver todo el catálogo</a>
+  </div></section>
+  <div class="f-bar" id="fBar">
+    <div class="f-bar-price num"><b>${fmt(p.c)}</b><small>contado</small></div>
+    <a class="f-wa" href="${wa}" target="_blank" rel="noopener" data-n="${esc(p.n)}" tabindex="-1">${WA_LINE}<span class="f-wa-long">Comprar por WhatsApp</span><span class="f-wa-short">Comprar</span></a>
+  </div>`;
+}
+const goneHtml = () => `${fichaTop()}<div class="wrap f-gone"><h1 tabindex="-1">Este perfume no está disponible</h1><a class="f-wa" href="./" data-home>Ver catálogo</a></div>`;
+
+// the sticky bar shows only once the main WhatsApp button has scrolled up out of view. A scroll listener rather than an
+// IntersectionObserver: a jump from below the screen to above it (no frame in view) would not count as a change there.
+let barSync = null;
+addEventListener("scroll", ()=>barSync && barSync(), {passive:true});
+function showFicha(slug){
+  const p = bySlug(slug);
+  barSync = null;
+  document.body.classList.add("ficha-on");
+  ficha.hidden = false;
+  ficha.innerHTML = p ? fichaHtml(p) : goneHtml();
+  ficha.classList.toggle("has-bar", !!p);
+  document.title = p ? `${p.n} · Griyata Parfums` : BASE_TITLE;
+  jump(0);
+  ficha.querySelector("h1").focus({preventScroll:true});
+  if(p){
+    const bar = $("fBar"), barLink = bar.querySelector("a"), main = $("fWa");
+    barSync = () => {
+      const on = main.getBoundingClientRect().bottom < 0;
+      if(on !== bar.classList.contains("on")){ bar.classList.toggle("on", on); barLink.tabIndex = on ? 0 : -1; }
+    };
+    barSync();
+  }
+}
+function showCatalog(y){
+  barSync = null;
+  document.body.classList.remove("ficha-on");
+  ficha.hidden = true; ficha.innerHTML = "";
+  document.title = BASE_TITLE;
+  fabWatch();
+  // the search bar was hidden, so its measured height is 0 until the observer catches up: measure it now
+  document.documentElement.style.setProperty("--controls-h", $("controls").offsetHeight + "px");
+  if(y === "list") $("list").scrollIntoView({block:"start", behavior:"instant"}); else jump(y || 0);
+}
+function openFicha(slug){
+  const st = history.state || {};
+  let depth = 1, fromCat = true;
+  if(document.body.classList.contains("ficha-on")){ depth = (st.depth || 0) + 1; fromCat = !!st.fromCat; }
+  else history.replaceState({cat:true, y:scrollY}, "");   // remember where the visitor was in the catalogue
+  history.pushState({ficha:slug, depth, fromCat}, "", "?perfume=" + encodeURIComponent(slug));
+  showFicha(slug);
+}
+// to = "list" scrolls to the catalogue's first perfume; otherwise the catalogue comes back where it was left
+let pendingY = null;
+function leaveFicha(to){
+  const st = history.state || {};
+  if(st.fromCat && st.depth){ pendingY = to || null; history.go(-st.depth); }
+  else { history.replaceState({cat:true, y:0}, "", homeUrl()); showCatalog(to || 0); }
+}
+addEventListener("popstate", e=>{
+  const slug = slugInUrl();
+  if(slug){ showFicha(slug); return; }
+  const y = pendingY !== null ? pendingY : (e.state && e.state.y) || 0;
+  pendingY = null;
+  showCatalog(y);
+});
+
+// a tap on a card or a carousel bottle opens its ficha; its WhatsApp button keeps doing its own thing.
+// Ctrl/Cmd-click on the photo still opens the ficha in a new tab.
+document.addEventListener("click", e=>{
+  const c = e.target.closest("[data-slug]");
+  if(!c || e.target.closest("a.wa, a.fbuy") || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  openFicha(c.dataset.slug);
+});
+ficha.addEventListener("click", e=>{
+  if(e.target.closest("[data-back]")){ e.preventDefault(); leaveFicha(); }
+  else if(e.target.closest("[data-home]")){ e.preventDefault(); leaveFicha("list"); }
+  else if(e.target.closest("#fShare")) share(bySlug(slugInUrl()));
+});
+
+// share the perfume's own page (perfume/<slug>.html, made by armar.py), which carries the link preview
+async function share(p){
+  if(!p) return;
+  const url = new URL("perfume/" + p.slug + ".html", location.href.split(/[?#]/)[0]).href;
+  if(navigator.share){
+    try{ await navigator.share({title:`${p.n} · Griyata Parfums`, url}); return; }
+    catch(err){ if(err.name === "AbortError") return; }
+  }
+  const b = $("fShare"), say = text => { b.classList.add("swap"); setTimeout(()=>{ $("fShareTx").textContent = text; b.classList.remove("swap"); }, calm ? 0 : 120); };
+  try{ await navigator.clipboard.writeText(url); say("Enlace copiado"); setTimeout(()=>say("Compartir"), 1800); }
+  catch{ prompt("Copiá el enlace:", url); }
+}
+
+// opened straight from a link: this entry is the first one, so "Volver al catálogo" goes to the home page
+if(slugInUrl()){ history.replaceState({ficha:slugInUrl(), depth:0, fromCat:false}, ""); showFicha(slugInUrl()); }
 
 render();
 window.griyataReady = true;
