@@ -16,6 +16,26 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Frambuesa",
+   "Manzana",
+   "Violeta",
+   "Naranja"
+  ],
+  "cor": [
+   "Rosa",
+   "Peonía",
+   "Iris",
+   "Jazmín"
+  ],
+  "fon": [
+   "Cedro",
+   "Ciprés",
+   "Pino",
+   "Ámbar"
+  ],
+  "desc": "Un aroma amaderado, audaz e intenso, con capas de notas florales indulgentes: 9pm Pour Femme es el perfume de noche seductor ideal. Abre con una mezcla ácida de frutas que pasa a un sendero almibarado de flores y desemboca en un bosque de calidez amaderada y terrosa.",
+  "acc": [],
   "foto": "78544.avif"
  },
  {
@@ -35,6 +55,23 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Bergamota",
+   "Pera"
+  ],
+  "cor": [
+   "Azahar",
+   "Peonía",
+   "Praliné"
+  ],
+  "fon": [
+   "Vainilla",
+   "Haba tonka",
+   "Ambroxan",
+   "Almizcle"
+  ],
+  "desc": "Una melodía floral y dulce que se despliega nota a nota. El fondo permanece limpio y moderno.",
+  "acc": [],
   "foto": "123646.avif"
  },
  {
@@ -54,6 +91,21 @@
    "Primavera",
    "Otoño"
   ],
+  "sal": [
+   "Lichi",
+   "Bergamota",
+   "Pimienta rosa"
+  ],
+  "cor": [
+   "Iris"
+  ],
+  "fon": [
+   "Praliné",
+   "Sándalo",
+   "Ambroxan"
+  ],
+  "desc": "Una fragancia floral frutal luminosa, creada por el maestro perfumista Olivier Cresp, que encarna una elegancia refinada.",
+  "acc": [],
   "foto": "b5664e408ed3.avif"
  },
  {
@@ -73,6 +125,23 @@
    "Primavera",
    "Otoño"
   ],
+  "sal": [
+   "Manzana",
+   "Pomelo",
+   "Granada"
+  ],
+  "cor": [
+   "Jazmín sambac",
+   "Iris",
+   "Cítricos"
+  ],
+  "fon": [
+   "Pachulí",
+   "Vetiver",
+   "Praliné"
+  ],
+  "desc": "Frutal y floral, con una salida ácida de frutas que enseguida se suaviza en un fondo dulce y cálido.",
+  "acc": [],
   "foto": "67146.avif"
  },
  {
@@ -92,6 +161,23 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Mystikal",
+   "Canela"
+  ],
+  "cor": [
+   "Tuberosa",
+   "Jazmín",
+   "Incienso",
+   "Mahonial"
+  ],
+  "fon": [
+   "Vainilla",
+   "Haba tonka",
+   "Almizcle"
+  ],
+  "desc": "Her Confession de Lattafa es una fragancia fascinante para mujer que equilibra con belleza calidez, misterio y elegancia. Es el perfume ideal para la mujer moderna que transmite seguridad, encanto y un toque de misterio, y es ideal para cualquier ocasión.",
+  "acc": [],
   "foto": "96864.avif"
  },
  {
@@ -111,6 +197,21 @@
    "Primavera",
    "Otoño"
   ],
+  "sal": [
+   "Azahar",
+   "Bergamota"
+  ],
+  "cor": [
+   "Tuberosa",
+   "Jazmín indio"
+  ],
+  "fon": [
+   "Vainilla",
+   "Almizcle blanco",
+   "Cedro"
+  ],
+  "desc": "Floral blanco y luminoso, con un comienzo de azahar y un fondo cremoso y almizclado. Rinde mejor en primavera y verano, y sirve para el día a día.",
+  "acc": [],
   "foto": "89028.avif"
  },
  {
@@ -130,6 +231,20 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Leche de rosas"
+  ],
+  "cor": [
+   "Merengue",
+   "Almendra"
+  ],
+  "fon": [
+   "Vainilla",
+   "Almizcle",
+   "Sándalo"
+  ],
+  "desc": "Una fragancia que captura la esencia de una fantasía dulce y soñadora. Abre con un toque suave y romántico y deja un final aterciopelado e irresistible.",
+  "acc": [],
   "foto": "98937.avif"
  },
  {
@@ -149,6 +264,24 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Mandarina",
+   "Bergamota",
+   "Pomelo"
+  ],
+  "cor": [
+   "Azahar",
+   "Frambuesa",
+   "Grosella negra"
+  ],
+  "fon": [
+   "Crema batida",
+   "Malvavisco",
+   "Almizcle",
+   "Ambreta"
+  ],
+  "desc": "Dulce y frutal, con frambuesa y un fondo esponjoso de malvavisco y crema que los cítricos aligeran. Ideal para primavera, de día o en la oficina.",
+  "acc": [],
   "foto": "89732.avif"
  },
  {
@@ -168,13 +301,29 @@
    "Primavera",
    "Otoño"
   ],
+  "sal": [
+   "Manzana",
+   "Lichi",
+   "Rosa"
+  ],
+  "cor": [
+   "Ciruela",
+   "Jazmín"
+  ],
+  "fon": [
+   "Vainilla",
+   "Musgo",
+   "Pachulí"
+  ],
+  "desc": "Frutal y dulce, con manzana jugosa y un toque de rosa. Va mejor en primavera y verano, para el día y salidas informales.",
+  "acc": [],
   "foto": "83309.avif"
  },
  {
   "s": "MUJER",
   "n": "Yara Moi",
-  "c": 80710,
-  "t": 96852,
+  "c": 81000,
+  "t": 97200,
   "notes": "Durazno · Caramelo · Sándalo",
   "b": "Lattafa",
   "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.80722.avif",
@@ -187,6 +336,23 @@
    "Primavera",
    "Otoño"
   ],
+  "sal": [
+   "Pera",
+   "Pimienta rosa",
+   "Grosella negra"
+  ],
+  "cor": [
+   "Tuberosa",
+   "Jazmín",
+   "Almendra"
+  ],
+  "fon": [
+   "Vainilla",
+   "Cashmeran",
+   "Pachulí"
+  ],
+  "desc": "Una mezcla fascinante de elegancia y sensualidad, creada para quienes dejan una impresión duradera. Deja una estela suave pero cautivadora.",
+  "acc": [],
   "foto": "80722.avif"
  },
  {
@@ -206,6 +372,22 @@
    "Primavera",
    "Otoño"
   ],
+  "sal": [
+   "S'mores de frutilla",
+   "Grosella negra"
+  ],
+  "cor": [
+   "Jazmín",
+   "Azahar"
+  ],
+  "fon": [
+   "Vainilla",
+   "Caramelo",
+   "Ámbar",
+   "Almizcle"
+  ],
+  "desc": "Una evolución más intensa del Yara original, que cambia la suavidad por un caos divertido y embriagador. Decadente, cremoso y peligrosamente adictivo.",
+  "acc": [],
   "foto": "117615.avif"
  },
  {
@@ -225,6 +407,23 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Mango",
+   "Coco",
+   "Maracuyá"
+  ],
+  "cor": [
+   "Jazmín",
+   "Azahar",
+   "Heliotropo"
+  ],
+  "fon": [
+   "Vainilla",
+   "Almizcle",
+   "Cashmeran"
+  ],
+  "desc": "Tropical y cremoso, con mango y coco que recuerdan a unas vacaciones de verano. Ideal para días de calor, salidas informales y viajes.",
+  "acc": [],
   "foto": "d0e27f2d99eb.avif"
  },
  {
@@ -244,6 +443,25 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Limón",
+   "Pimienta rosa",
+   "Menta",
+   "Grosella negra"
+  ],
+  "cor": [
+   "Manzana",
+   "Incienso",
+   "Cedro"
+  ],
+  "fon": [
+   "Pachulí",
+   "Jazmín",
+   "Jengibre",
+   "Sándalo"
+  ],
+  "desc": "Una fragancia vigorizante y fresca que captura la esencia de un chapuzón matutino en aguas cristalinas. A medida que evoluciona, los acordes acuáticos y ozónicos toman protagonismo y crean una experiencia refrescante y revitalizante.",
+  "acc": [],
   "foto": "78611.avif"
  },
  {
@@ -263,6 +481,22 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Pimienta rosa",
+   "Bergamota"
+  ],
+  "cor": [
+   "Rosa turca",
+   "Rosa búlgara",
+   "Jazmín"
+  ],
+  "fon": [
+   "Oud",
+   "Ámbar",
+   "Vainilla"
+  ],
+  "desc": "Una fragancia cálida con vainilla, ámbar y rosas. Una mezcla excepcionalmente lograda de rosas, oud y notas cálidas, muy adecuada para cualquier ocasión.",
+  "acc": [],
   "foto": "68214.avif"
  },
  {
@@ -282,6 +516,23 @@
    "Primavera",
    "Otoño"
   ],
+  "sal": [
+   "Bergamota",
+   "Notas verdes"
+  ],
+  "cor": [
+   "Melón",
+   "Ananá",
+   "Notas gourmand",
+   "Ámbar"
+  ],
+  "fon": [
+   "Notas amaderadas",
+   "Vainilla",
+   "Almizcle"
+  ],
+  "desc": "Una obra maestra opulenta que combina el encanto atemporal del ámbar con la profundidad excepcional del oud. Deja una estela elegante e inolvidable, ideal como perfume distintivo o como regalo para alguien especial.",
+  "acc": [],
   "foto": "51816.avif"
  },
  {
@@ -301,6 +552,25 @@
    "Invierno",
    "Otoño"
   ],
+  "sal": [
+   "Canela",
+   "Cardamomo",
+   "Jengibre"
+  ],
+  "cor": [
+   "Praliné",
+   "Frutas confitadas",
+   "Flores blancas"
+  ],
+  "fon": [
+   "Vainilla",
+   "Café",
+   "Haba tonka",
+   "Benjuí",
+   "Almizcle"
+  ],
+  "desc": "Especiado y goloso, con canela y cardamomo sobre un fondo de café y praliné que recuerda a una pastelería. Brilla en otoño e invierno, de noche, en cenas y salidas.",
+  "acc": [],
   "foto": "88175.avif"
  },
  {
@@ -320,6 +590,27 @@
    "Invierno",
    "Otoño"
   ],
+  "sal": [
+   "Canela",
+   "Nuez moscada",
+   "Bergamota"
+  ],
+  "cor": [
+   "Dátiles",
+   "Praliné",
+   "Tuberosa",
+   "Mahonial"
+  ],
+  "fon": [
+   "Vainilla",
+   "Haba tonka",
+   "Amberwood",
+   "Mirra",
+   "Benjuí",
+   "Akigalawood"
+  ],
+  "desc": "Dulce y especiado, con canela y dátiles sobre un fondo cálido de vainilla. Pensado para otoño e invierno, de noche, en cenas y salidas.",
+  "acc": [],
   "foto": "75805.avif"
  },
  {
@@ -339,6 +630,24 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Salvia",
+   "Mandarina",
+   "Naranja",
+   "Azafrán"
+  ],
+  "cor": [
+   "Caramelo",
+   "Haba tonka",
+   "Tagetes"
+  ],
+  "fon": [
+   "Vetiver",
+   "Cedro",
+   "Ambroxan"
+  ],
+  "desc": "Una fragancia vibrante y moderna que encarna una calidez ámbar amaderada con un giro cítrico gourmand.",
+  "acc": [],
   "foto": "83132.avif"
  },
  {
@@ -358,6 +667,25 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Limón",
+   "Jengibre",
+   "Pomelo",
+   "Mango"
+  ],
+  "cor": [
+   "Jazmín",
+   "Violeta",
+   "Cedro"
+  ],
+  "fon": [
+   "Ámbar gris",
+   "Notas amaderadas",
+   "Musgo de roble",
+   "Benjuí"
+  ],
+  "desc": "Una creación magistral de Lattafa que encarna la grandeza y la sofisticación de la ciudad que le da nombre. Un aroma que habla de noches lujosas, reuniones opulentas y una presencia innegable.",
+  "acc": [],
   "foto": "20b783ab0aa9.avif"
  },
  {
@@ -377,6 +705,22 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Azafrán",
+   "Nuez moscada",
+   "Lavanda"
+  ],
+  "cor": [
+   "Oud",
+   "Pachulí"
+  ],
+  "fon": [
+   "Oud",
+   "Pachulí",
+   "Almizcle"
+  ],
+  "desc": "Amaderado y oscuro, con un oud suavizado que el azafrán y la nuez moscada vuelven seco y especiado. Va mejor en otoño e invierno, de noche o en ocasiones arregladas.",
+  "acc": [],
   "foto": "64948.avif"
  },
  {
@@ -396,6 +740,21 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Ananá",
+   "Azafrán"
+  ],
+  "cor": [
+   "Abeto balsámico",
+   "Jazmín"
+  ],
+  "fon": [
+   "Ámbar",
+   "Cedro",
+   "Oud"
+  ],
+  "desc": "Frutal y amaderado: abre con un ananá muy marcado y se asienta en maderas y ámbar con un oud discreto. Sirve para el día a día y para salir de noche.",
+  "acc": [],
   "foto": "67996.avif"
  },
  {
@@ -415,6 +774,23 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Coco",
+   "Cítricos",
+   "Ananá"
+  ],
+  "cor": [
+   "Ylang-ylang",
+   "Frangipani",
+   "Jazmín"
+  ],
+  "fon": [
+   "Vainilla",
+   "Sándalo",
+   "Almizcle blanco"
+  ],
+  "desc": "Una fragancia unisex suave y tropical. Abre con un toque luminoso y fresco, y se asienta en un fondo rico y duradero.",
+  "acc": [],
   "foto": "82590.avif"
  },
  {
@@ -434,6 +810,24 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Bergamota",
+   "Lavandín",
+   "Canela",
+   "Manzana"
+  ],
+  "cor": [
+   "Lirio de los valles",
+   "Azahar"
+  ],
+  "fon": [
+   "Pachulí",
+   "Ámbar",
+   "Vainilla",
+   "Haba tonka"
+  ],
+  "desc": "Dulce y cálido, con vainilla y un toque especiado que lo hacen intenso y llamativo. Para noches de otoño e invierno: cenas, citas y salidas.",
+  "acc": [],
   "foto": "65414.avif"
  },
  {
@@ -453,13 +847,31 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Pimienta rosa",
+   "Azafrán",
+   "Pomelo"
+  ],
+  "cor": [
+   "Tabaco",
+   "Cedro",
+   "Vainilla"
+  ],
+  "fon": [
+   "Pachulí",
+   "Olíbano",
+   "Cashmeran",
+   "Ámbar seco"
+  ],
+  "desc": "Una evolución más profunda y concentrada del Asad original. La salida es intensa, especiada y llena de tensión.",
+  "acc": [],
   "foto": "117616.avif"
  },
  {
   "s": "HOMBRE",
   "n": "Atlas",
-  "c": 90110,
-  "t": 108132,
+  "c": 90450,
+  "t": 108540,
   "notes": "Sal marina · Iris · Ámbar gris",
   "b": "Lattafa",
   "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.89765.2x.avif",
@@ -471,6 +883,22 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Sal",
+   "Notas marinas",
+   "Limón"
+  ],
+  "cor": [
+   "Iris",
+   "Davana"
+  ],
+  "fon": [
+   "Ámbar gris",
+   "Sándalo",
+   "Musgo de roble"
+  ],
+  "desc": "Marino y salado, como brisa de mar con limón, que con las horas se vuelve más suave y amaderado. Ideal para verano y al aire libre.",
+  "acc": [],
   "foto": "16cb4e3e2786.avif"
  },
  {
@@ -490,6 +918,29 @@
    "Primavera",
    "Verano"
   ],
+  "sal": [
+   "Bergamota",
+   "Pimienta rosa",
+   "Azahar",
+   "Jazmín"
+  ],
+  "cor": [
+   "Lavanda",
+   "Tagetes",
+   "Geranio",
+   "Vetiver",
+   "Elemí",
+   "Azafrán"
+  ],
+  "fon": [
+   "Ambroxan",
+   "Ámbar",
+   "Pachulí",
+   "Cedro",
+   "Láudano"
+  ],
+  "desc": "Una fragancia rica y reconfortante que encarna una sofisticación atemporal.",
+  "acc": [],
   "foto": "77860.avif"
  },
  {
@@ -509,13 +960,32 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Manzana",
+   "Bergamota",
+   "Jengibre"
+  ],
+  "cor": [
+   "Lavanda",
+   "Salvia",
+   "Bayas de enebro",
+   "Geranio"
+  ],
+  "fon": [
+   "Haba tonka",
+   "Cedro",
+   "Amberwood",
+   "Vetiver"
+  ],
+  "desc": "Fresco y limpio, con manzana y bergamota que dan paso a lavanda y maderas suaves. Cómodo para el día, el trabajo y salidas informales.",
+  "acc": [],
   "foto": "70465.avif"
  },
  {
   "s": "HOMBRE",
   "n": "Hawas for Him",
-  "c": 82455,
-  "t": 98946,
+  "c": 82765,
+  "t": 99318,
   "notes": "Manzana · Ciruela · Ámbar gris",
   "b": "Rasasi",
   "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.46890.avif",
@@ -528,6 +998,26 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Bergamota",
+   "Manzana",
+   "Limón",
+   "Canela"
+  ],
+  "cor": [
+   "Azahar",
+   "Cardamomo",
+   "Ciruela",
+   "Notas acuáticas"
+  ],
+  "fon": [
+   "Pachulí",
+   "Ámbar gris",
+   "Madera flotante",
+   "Almizcle"
+  ],
+  "desc": "Fresco, frutal y acuático, con manzana jugosa sobre un fondo marino suave. Pensado para primavera y verano, rinde en el día a día y en salidas.",
+  "acc": [],
   "foto": "46890.avif"
  },
  {
@@ -547,6 +1037,23 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Agua de coco",
+   "Jengibre",
+   "Hoja de higuera"
+  ],
+  "cor": [
+   "Coco",
+   "Higo",
+   "Menta"
+  ],
+  "fon": [
+   "Sándalo",
+   "Haba tonka",
+   "Almizcle"
+  ],
+  "desc": "Cremoso y tropical, con el coco como protagonista y un toque verde de higo. Para días de calor, de día y en planes al aire libre.",
+  "acc": [],
   "foto": "108054.avif"
  },
  {
@@ -566,13 +1073,31 @@
    "Otoño",
    "Invierno"
   ],
+  "sal": [
+   "Ananá",
+   "Crème brûlée"
+  ],
+  "cor": [
+   "Canela",
+   "Cúrcuma",
+   "Pimienta negra",
+   "Benjuí"
+  ],
+  "fon": [
+   "Vainilla",
+   "Sándalo",
+   "Cashmeran",
+   "Musgo"
+  ],
+  "desc": "Goloso y especiado, con ananá y crème brûlée envueltos en canela y pimienta, más dulce que amaderado. Es versátil: sirve tanto de día como de noche.",
+  "acc": [],
   "foto": "84302.avif"
  },
  {
   "s": "HOMBRE",
   "n": "Jean lowe inmortal",
-  "c": 77790,
-  "t": 93348,
+  "c": 78060,
+  "t": 93672,
   "notes": "Pomelo · Jengibre · Ambroxan",
   "b": "Maison Alhambra",
   "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.83666.2x.avif",
@@ -585,6 +1110,23 @@
    "Primavera",
    "Verano"
   ],
+  "sal": [
+   "Pomelo",
+   "Jengibre",
+   "Bergamota"
+  ],
+  "cor": [
+   "Romero",
+   "Salvia",
+   "Geranio"
+  ],
+  "fon": [
+   "Ambroxan",
+   "Ámbar",
+   "Láudano"
+  ],
+  "desc": "Fresco y aromático, con una salida cítrica y algo picante que termina en un fondo ambarado y limpio. Va mejor en primavera y verano, y acompaña del día a la noche.",
+  "acc": [],
   "foto": "436650304fa1.avif"
  },
  {
@@ -604,6 +1146,27 @@
    "Verano",
    "Primavera"
   ],
+  "sal": [
+   "Cidra",
+   "Limón",
+   "Naranja",
+   "Menta",
+   "Grosella negra",
+   "Cilantro"
+  ],
+  "cor": [
+   "Damasco",
+   "Albahaca",
+   "Semilla de zanahoria",
+   "Rosa de mayo"
+  ],
+  "fon": [
+   "Higo",
+   "Ambreta",
+   "Dátiles"
+  ],
+  "desc": "Fresco y cítrico, con menta y frutas como el damasco que le dan un aire liviano y veraniego. Para días de calor, de día y en planes informales.",
+  "acc": [],
   "foto": "75ebdc3d5316.avif"
  },
  {
@@ -623,6 +1186,23 @@
    "Invierno",
    "Otoño"
   ],
+  "sal": [
+   "Lavanda",
+   "Menta",
+   "Salvia"
+  ],
+  "cor": [
+   "Vainilla",
+   "Tabaco",
+   "Azahar"
+  ],
+  "fon": [
+   "Haba tonka",
+   "Benjuí",
+   "Láudano"
+  ],
+  "desc": "Un aroma majestuoso, duradero y sofisticado. Ideal para cualquier ocasión, encarna elegancia y seguridad.",
+  "acc": [],
   "foto": "97995.avif"
  }
 ]
