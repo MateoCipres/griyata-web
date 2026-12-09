@@ -76,6 +76,48 @@
  },
  {
   "s": "MUJER",
+  "n": "BAD Femme",
+  "c": 75045,
+  "t": 90054,
+  "notes": "Almendra · Tuberosa · Cacao",
+  "b": "Maison Alhambra",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.92517.2x.avif",
+  "fam": [
+   "Florales",
+   "Dulces"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Otoño",
+   "Invierno"
+  ],
+  "sal": [
+   "Bergamota",
+   "Almendra",
+   "Café",
+   "Limón"
+  ],
+  "cor": [
+   "Tuberosa",
+   "Azahar",
+   "Jazmín sambac",
+   "Rosa búlgara",
+   "Iris"
+  ],
+  "fon": [
+   "Haba tonka",
+   "Vainilla",
+   "Almizcle",
+   "Cacao",
+   "Praliné",
+   "Sándalo"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "795407713ab8.avif"
+ },
+ {
+  "s": "MUJER",
   "n": "Club de nuit Maleka",
   "c": 92850,
   "t": 111420,
@@ -107,6 +149,85 @@
   "desc": "Una fragancia floral frutal luminosa, creada por el maestro perfumista Olivier Cresp, que encarna una elegancia refinada.",
   "acc": [],
   "foto": "b5664e408ed3.avif"
+ },
+ {
+  "s": "MUJER",
+  "n": "Fakhar Pride Rose",
+  "c": 89269,
+  "t": 107123,
+  "notes": "Granada · Tuberosa · Vainilla",
+  "b": "Lattafa",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.70466.2x.avif",
+  "fam": [
+   "Florales",
+   "Frutales"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Primavera",
+   "Verano"
+  ],
+  "sal": [
+   "Frutas",
+   "Lirio",
+   "Granada",
+   "Aldehídos"
+  ],
+  "cor": [
+   "Tuberosa",
+   "Jazmín",
+   "Gardenia",
+   "Ylang-ylang",
+   "Madreselva",
+   "Rosa",
+   "Peonía"
+  ],
+  "fon": [
+   "Vainilla",
+   "Almizcle blanco",
+   "Sándalo",
+   "Ambroxan"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "9d92d03070f7.avif"
+ },
+ {
+  "s": "MUJER",
+  "n": "Fatima Velvet Love",
+  "c": 78601,
+  "t": 94321,
+  "notes": "Maracuyá · Jazmín · Caramelo",
+  "b": "Zimaya",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.120898.2x.avif",
+  "fam": [
+   "Frutales",
+   "Florales"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Primavera",
+   "Verano"
+  ],
+  "sal": [
+   "Maracuyá",
+   "Notas acuáticas",
+   "Pera",
+   "Durazno"
+  ],
+  "cor": [
+   "Lirio de los valles",
+   "Jazmín",
+   "Ylang-ylang"
+  ],
+  "fon": [
+   "Almizcle",
+   "Sándalo",
+   "Caramelo"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "19145118a8a8.avif"
  },
  {
   "s": "MUJER",
@@ -179,6 +300,42 @@
   "desc": "Her Confession de Lattafa es una fragancia fascinante para mujer que equilibra con belleza calidez, misterio y elegancia. Es el perfume ideal para la mujer moderna que transmite seguridad, encanto y un toque de misterio, y es ideal para cualquier ocasión.",
   "acc": [],
   "foto": "96864.avif"
+ },
+ {
+  "s": "MUJER",
+  "n": "La Vivacité Intensa",
+  "c": 73267,
+  "t": 87920,
+  "notes": "Pera · Iris · Praliné",
+  "b": "Maison Alhambra",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.100488.2x.avif",
+  "fam": [
+   "Dulces",
+   "Frutales"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Otoño",
+   "Invierno"
+  ],
+  "sal": [
+   "Grosella negra",
+   "Pera"
+  ],
+  "cor": [
+   "Iris",
+   "Azahar",
+   "Jazmín"
+  ],
+  "fon": [
+   "Pachulí",
+   "Vainilla",
+   "Praliné",
+   "Haba tonka"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "cbea9903cc5f.avif"
  },
  {
   "s": "MUJER",
@@ -321,6 +478,71 @@
  },
  {
   "s": "MUJER",
+  "n": "Tiramisu S'mores",
+  "c": 78601,
+  "t": 94321,
+  "notes": "Malvavisco · Galleta · Caramelo",
+  "b": "Zimaya",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.118755.2x.avif",
+  "fam": [
+   "Dulces"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Otoño",
+   "Invierno"
+  ],
+  "sal": [
+   "Malvavisco",
+   "Chocolate",
+   "Café",
+   "Bergamota",
+   "Flor de nectarina"
+  ],
+  "cor": [
+   "Galleta",
+   "Vainilla",
+   "Leche",
+   "Almizcle",
+   "Almendra"
+  ],
+  "fon": [
+   "Azúcar",
+   "Caramelo",
+   "Notas cremosas",
+   "Almizcle",
+   "Ámbar"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "40fb1508dbac.avif"
+ },
+ {
+  "s": "MUJER",
+  "n": "Yara",
+  "c": 87491,
+  "t": 104989,
+  "notes": "Orquídea · Frutas tropicales · Vainilla",
+  "b": "Lattafa",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.76880.avif",
+  "fam": [
+   "Dulces",
+   "Frutales"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Primavera",
+   "Otoño"
+  ],
+  "sal": [],
+  "cor": [],
+  "fon": [],
+  "desc": "",
+  "acc": [],
+  "foto": "76880.avif"
+ },
+ {
+  "s": "MUJER",
   "n": "Yara Moi",
   "c": 81232,
   "t": 97478,
@@ -354,6 +576,30 @@
   "desc": "Una mezcla fascinante de elegancia y sensualidad, creada para quienes dejan una impresión duradera. Deja una estela suave pero cautivadora.",
   "acc": [],
   "foto": "80722.avif"
+ },
+ {
+  "s": "MUJER",
+  "n": "Yara candy",
+  "c": 85713,
+  "t": 102856,
+  "notes": "Grosella negra · Caramelo de frutilla · Vainilla",
+  "b": "Lattafa",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.95752.2x.avif",
+  "fam": [
+   "Dulces",
+   "Frutales"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Primavera",
+   "Verano"
+  ],
+  "sal": [],
+  "cor": [],
+  "fon": [],
+  "desc": "",
+  "acc": [],
+  "foto": "eca73ed138bd.avif"
  },
  {
   "s": "MUJER",
@@ -425,6 +671,43 @@
   "desc": "Tropical y cremoso, con mango y coco que recuerdan a unas vacaciones de verano. Ideal para días de calor, salidas informales y viajes.",
   "acc": [],
   "foto": "d0e27f2d99eb.avif"
+ },
+ {
+  "s": "UNISEX",
+  "n": "9PM Rebel",
+  "c": 105271,
+  "t": 126325,
+  "notes": "Ananá · Cedro · Caramelo",
+  "b": "Afnan",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.99238.2x.avif",
+  "fam": [
+   "Frutales",
+   "Amaderados"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Primavera",
+   "Otoño"
+  ],
+  "sal": [
+   "Ananá",
+   "Manzana verde",
+   "Mandarina"
+  ],
+  "cor": [
+   "Musgo de roble",
+   "Cedro",
+   "Vainilla"
+  ],
+  "fon": [
+   "Madera seca",
+   "Ámbar gris",
+   "Caramelo",
+   "Almizcle"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "22637d329e8c.avif"
  },
  {
   "s": "UNISEX",
@@ -652,6 +935,45 @@
  },
  {
   "s": "UNISEX",
+  "n": "Odyssey Go Mango",
+  "c": 76823,
+  "t": 92188,
+  "notes": "Limón · Mango · Vainilla",
+  "b": "Armaf",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.115130.2x.avif",
+  "fam": [
+   "Frutales",
+   "Dulces"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Verano",
+   "Primavera"
+  ],
+  "sal": [
+   "Limón",
+   "Jengibre",
+   "Pimienta rosa",
+   "Flores blancas"
+  ],
+  "cor": [
+   "Mango",
+   "Madera seca",
+   "Haba tonka"
+  ],
+  "fon": [
+   "Ámbar",
+   "Vainilla",
+   "Guayaco",
+   "Almizcle",
+   "Notas de nuez"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "9d691da3f878.avif"
+ },
+ {
+  "s": "UNISEX",
   "n": "Opulent dubai",
   "c": 82122,
   "t": 98546,
@@ -725,6 +1047,30 @@
  },
  {
   "s": "UNISEX",
+  "n": "Philos Pura",
+  "c": 71489,
+  "t": 85787,
+  "notes": "Naranja · Frutas · Vainilla",
+  "b": "Maison Alhambra",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.95874.avif",
+  "fam": [
+   "Cítricos",
+   "Dulces"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Primavera",
+   "Verano"
+  ],
+  "sal": [],
+  "cor": [],
+  "fon": [],
+  "desc": "",
+  "acc": [],
+  "foto": "95874.avif"
+ },
+ {
+  "s": "UNISEX",
   "n": "Qaed al fursan (negro)",
   "c": 74185,
   "t": 89022,
@@ -794,6 +1140,44 @@
   "foto": "82590.avif"
  },
  {
+  "s": "UNISEX",
+  "n": "Tahiti Colada",
+  "c": 89625,
+  "t": 107550,
+  "notes": "Ananá · Coco · Vainilla",
+  "b": "Gulf Orchid",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.108951.2x.avif",
+  "fam": [
+   "Frutales",
+   "Dulces"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Verano",
+   "Primavera"
+  ],
+  "sal": [
+   "Ananá",
+   "Coco",
+   "Notas acuáticas",
+   "Licor"
+  ],
+  "cor": [
+   "Aceite de monoi",
+   "Coco",
+   "Tuberosa"
+  ],
+  "fon": [
+   "Vainilla",
+   "Crema batida",
+   "Sándalo",
+   "Almizcle"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "2ae209c131fe.avif"
+ },
+ {
   "s": "HOMBRE",
   "n": "9PM",
   "c": 86473,
@@ -829,6 +1213,68 @@
   "desc": "Dulce y cálido, con vainilla y un toque especiado que lo hacen intenso y llamativo. Para noches de otoño e invierno: cenas, citas y salidas.",
   "acc": [],
   "foto": "65414.avif"
+ },
+ {
+  "s": "HOMBRE",
+  "n": "9pm night out",
+  "c": 114161,
+  "t": 136993,
+  "notes": "Pitahaya · Toffee · Pachulí",
+  "b": "Afnan",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.123313.avif",
+  "fam": [
+   "Dulces",
+   "Amaderados"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Otoño",
+   "Invierno"
+  ],
+  "sal": [],
+  "cor": [],
+  "fon": [],
+  "desc": "",
+  "acc": [],
+  "foto": "123313.avif"
+ },
+ {
+  "s": "HOMBRE",
+  "n": "Asad",
+  "c": 83935,
+  "t": 100722,
+  "notes": "Pimienta negra · Café · Vainilla",
+  "b": "Lattafa",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.72821.2x.avif",
+  "fam": [
+   "Especiados",
+   "Amaderados"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Otoño",
+   "Invierno"
+  ],
+  "sal": [
+   "Pimienta negra",
+   "Tabaco",
+   "Ananá"
+  ],
+  "cor": [
+   "Pachulí",
+   "Café",
+   "Iris"
+  ],
+  "fon": [
+   "Vainilla",
+   "Ámbar",
+   "Madera seca",
+   "Benjuí",
+   "Láudano"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "4e1e105a65df.avif"
  },
  {
   "s": "HOMBRE",
@@ -900,6 +1346,27 @@
   "desc": "Marino y salado, como brisa de mar con limón, que con las horas se vuelve más suave y amaderado. Ideal para verano y al aire libre.",
   "acc": [],
   "foto": "16cb4e3e2786.avif"
+ },
+ {
+  "s": "HOMBRE",
+  "n": "Club de Nuit Intense Man",
+  "c": 89269,
+  "t": 107123,
+  "notes": "Ananá · Abedul · Ámbar gris",
+  "b": "Armaf",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.34696.avif",
+  "fam": [
+   "Frutales",
+   "Amaderados"
+  ],
+  "ing": "2026-12-09",
+  "est": [],
+  "sal": [],
+  "cor": [],
+  "fon": [],
+  "desc": "",
+  "acc": [],
+  "foto": "34696.avif"
  },
  {
   "s": "HOMBRE",
@@ -983,6 +1450,43 @@
  },
  {
   "s": "HOMBRE",
+  "n": "Hawas Malibu",
+  "c": 92825,
+  "t": 111390,
+  "notes": "Ananá · Lavanda · Haba tonka",
+  "b": "Rasasi",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.112707.2x.avif",
+  "fam": [
+   "Frutales",
+   "Dulces"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Primavera",
+   "Verano"
+  ],
+  "sal": [
+   "Ananá",
+   "Naranja",
+   "Pomelo"
+  ],
+  "cor": [
+   "Ámbar",
+   "Iris",
+   "Lavanda"
+  ],
+  "fon": [
+   "Haba tonka",
+   "Almizcle",
+   "Pachulí",
+   "Cashmeran"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "c2cc0bf7347b.avif"
+ },
+ {
+  "s": "HOMBRE",
   "n": "Hawas for Him",
   "c": 83013,
   "t": 99616,
@@ -1019,6 +1523,30 @@
   "desc": "Fresco, frutal y acuático, con manzana jugosa sobre un fondo marino suave. Pensado para primavera y verano, rinde en el día a día y en salidas.",
   "acc": [],
   "foto": "46890.avif"
+ },
+ {
+  "s": "HOMBRE",
+  "n": "Hawas ice",
+  "c": 89269,
+  "t": 107123,
+  "notes": "Manzana · Cardamomo · Musgo",
+  "b": "Rasasi",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.89050.avif",
+  "fam": [
+   "Frescos",
+   "Especiados"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Verano",
+   "Primavera"
+  ],
+  "sal": [],
+  "cor": [],
+  "fon": [],
+  "desc": "",
+  "acc": [],
+  "foto": "89050.avif"
  },
  {
   "s": "HOMBRE",
@@ -1168,6 +1696,42 @@
   "desc": "Fresco y cítrico, con menta y frutas como el damasco que le dan un aire liviano y veraniego. Para días de calor, de día y en planes informales.",
   "acc": [],
   "foto": "75ebdc3d5316.avif"
+ },
+ {
+  "s": "HOMBRE",
+  "n": "Odyssey Homme White Edition",
+  "c": 91047,
+  "t": 109256,
+  "notes": "Cardamomo · Ananá · Vainilla",
+  "b": "Armaf",
+  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.64466.2x.avif",
+  "fam": [
+   "Frescos",
+   "Especiados"
+  ],
+  "ing": "2026-12-09",
+  "est": [
+   "Primavera",
+   "Verano"
+  ],
+  "sal": [
+   "Cardamomo",
+   "Pimienta rosa",
+   "Menta"
+  ],
+  "cor": [
+   "Salvia",
+   "Notas acuáticas",
+   "Ananá"
+  ],
+  "fon": [
+   "Vainilla",
+   "Amberwood",
+   "Cedro"
+  ],
+  "desc": "",
+  "acc": [],
+  "foto": "dd8d8399b78f.avif"
  },
  {
   "s": "HOMBRE",
