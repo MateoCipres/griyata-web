@@ -1360,7 +1360,10 @@
    "Amaderados"
   ],
   "ing": "2026-12-09",
-  "est": [],
+  "est": [
+   "Verano",
+   "Primavera"
+  ],
   "sal": [],
   "cor": [],
   "fon": [],
