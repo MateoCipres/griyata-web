@@ -15,6 +15,8 @@ La página se actualiza sola desde la planilla de Google (hojas publicadas "Cat�
 GitHub corre `actualizar.py` cada 15 minutos (`.github/workflows/actualizar.yml`): lee la planilla, baja las fotos nuevas, arma la página y la publica si algo cambió.
 Para forzarlo: pestaña Actions → "Actualizar desde la planilla" → Run workflow.
 
+Como el horario de GitHub suele atrasarse horas, `apps-script/disparador.gs` corre en el Apps Script de la planilla y dispara el workflow cada 15 minutos. El horario de GitHub queda de respaldo. El token de GitHub se guarda en Propiedades del script (`GITHUB_TOKEN`), nunca en el código: cuando venza, crear uno nuevo y correr `guardarToken` otra vez.
+
 ## Ficha de cada perfume
 
 Al tocar un perfume se abre su ficha en `?perfume=<nombre-en-minúsculas-con-guiones>`.
