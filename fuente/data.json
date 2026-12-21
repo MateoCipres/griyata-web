@@ -76,48 +76,6 @@
  },
  {
   "s": "MUJER",
-  "n": "BAD Femme",
-  "c": 75045,
-  "t": 90054,
-  "notes": "Almendra · Tuberosa · Cacao",
-  "b": "Maison Alhambra",
-  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.92517.2x.avif",
-  "fam": [
-   "Florales",
-   "Dulces"
-  ],
-  "ing": "2026-12-09",
-  "est": [
-   "Otoño",
-   "Invierno"
-  ],
-  "sal": [
-   "Bergamota",
-   "Almendra",
-   "Café",
-   "Limón"
-  ],
-  "cor": [
-   "Tuberosa",
-   "Azahar",
-   "Jazmín sambac",
-   "Rosa búlgara",
-   "Iris"
-  ],
-  "fon": [
-   "Haba tonka",
-   "Vainilla",
-   "Almizcle",
-   "Cacao",
-   "Praliné",
-   "Sándalo"
-  ],
-  "desc": "",
-  "acc": [],
-  "foto": "795407713ab8.avif"
- },
- {
-  "s": "MUJER",
   "n": "Club de nuit Maleka",
   "c": 92850,
   "t": 111420,
@@ -188,7 +146,7 @@
    "Sándalo",
    "Ambroxan"
   ],
-  "desc": "",
+  "desc": "Floral y luminoso: abre con granada y frutas, se despliega en un ramo blanco de tuberosa, jazmín, gardenia y rosa, y cierra suave con vainilla, almizcle blanco y sándalo. Ideal para el día en primavera y verano.",
   "acc": [],
   "foto": "9d92d03070f7.avif"
  },
@@ -225,7 +183,7 @@
    "Sándalo",
    "Caramelo"
   ],
-  "desc": "",
+  "desc": "Frutal y floral: maracuyá, pera y durazno con un toque acuático, un corazón de lirio de los valles, jazmín e ylang-ylang, y un fondo cálido de caramelo, almizcle y sándalo. Fresco y femenino, para primavera y verano.",
   "acc": [],
   "foto": "19145118a8a8.avif"
  },
@@ -333,7 +291,7 @@
    "Praliné",
    "Haba tonka"
   ],
-  "desc": "",
+  "desc": "Dulce y frutal: abre con pera y grosella negra, pasa a iris, azahar y jazmín, y termina en un fondo goloso de praliné, vainilla, haba tonka y pachulí. Ideal para otoño e invierno.",
   "acc": [],
   "foto": "cbea9903cc5f.avif"
  },
@@ -513,7 +471,7 @@
    "Almizcle",
    "Ámbar"
   ],
-  "desc": "",
+  "desc": "Un postre hecho perfume: malvavisco, chocolate y café sobre galleta, vainilla y leche, con un fondo de caramelo, azúcar y ámbar. Goloso y cálido, ideal para otoño e invierno.",
   "acc": [],
   "foto": "40fb1508dbac.avif"
  },
@@ -534,10 +492,21 @@
    "Primavera",
    "Otoño"
   ],
-  "sal": [],
-  "cor": [],
-  "fon": [],
-  "desc": "",
+  "sal": [
+   "Heliotropo",
+   "Mandarina",
+   "Orquídea"
+  ],
+  "cor": [
+   "Flores",
+   "Frutas tropicales"
+  ],
+  "fon": [
+   "Vainilla",
+   "Sándalo",
+   "Almizcle"
+  ],
+  "desc": "Floral y dulce: abre con orquídea, heliotropo y mandarina jugosa, sigue con frutas tropicales y cierra con vainilla, almizcle y sándalo. Suave y femenino, ideal para el día a día.",
   "acc": [],
   "foto": "76880.avif"
  },
@@ -594,10 +563,21 @@
    "Primavera",
    "Verano"
   ],
-  "sal": [],
-  "cor": [],
-  "fon": [],
-  "desc": "",
+  "sal": [
+   "Grosella negra",
+   "Mandarina verde"
+  ],
+  "cor": [
+   "Gardenia",
+   "Caramelo de frutilla"
+  ],
+  "fon": [
+   "Vainilla",
+   "Ámbar",
+   "Sándalo",
+   "Almizcle"
+  ],
+  "desc": "Frutal y golosa: abre con grosella negra y mandarina verde, pasa a gardenia con caramelo de frutilla y termina en vainilla, ámbar, sándalo y almizcle. Alegre y juvenil, ideal para primavera y verano.",
   "acc": [],
   "foto": "eca73ed138bd.avif"
  },
@@ -931,7 +911,7 @@
    "Almizcle",
    "Notas de nuez"
   ],
-  "desc": "",
+  "desc": "Tropical y jugoso: limón, jengibre y pimienta rosa abren paso a un mango con maderas secas y haba tonka, sobre un fondo cremoso de vainilla, ámbar y guayaco. Ideal para verano y primavera.",
   "acc": [],
   "foto": "9d691da3f878.avif"
  },
@@ -1112,7 +1092,7 @@
    "Sándalo",
    "Almizcle"
   ],
-  "desc": "",
+  "desc": "Una piña colada en perfume: ananá, coco y un toque de licor, con aceite de monoi y tuberosa en el corazón, y un fondo cremoso de vainilla, crema batida y sándalo. Ideal para verano y primavera.",
   "acc": [],
   "foto": "2ae209c131fe.avif"
  },
@@ -1170,10 +1150,27 @@
    "Otoño",
    "Invierno"
   ],
-  "sal": [],
-  "cor": [],
-  "fon": [],
-  "desc": "",
+  "sal": [
+   "Pitahaya",
+   "Bergamota",
+   "Coñac",
+   "Lavanda",
+   "Manzana"
+  ],
+  "cor": [
+   "Cardamomo",
+   "Mahonial",
+   "Gamuza",
+   "Toffee",
+   "Cedro"
+  ],
+  "fon": [
+   "Haba tonka",
+   "Akigalawood",
+   "Ambrofix",
+   "Pachulí"
+  ],
+  "desc": "Audaz y unisex: abre con pitahaya, manzana, bergamota y un toque de coñac, se vuelve cálido con toffee, cardamomo y gamuza, y deja una estela profunda de haba tonka y pachulí. Pensado para la noche, en otoño e invierno.",
   "acc": [],
   "foto": "123313.avif"
  },
@@ -1211,7 +1208,7 @@
    "Benjuí",
    "Láudano"
   ],
-  "desc": "",
+  "desc": "Especiado y amaderado: pimienta negra, tabaco y ananá, con un corazón de café, pachulí e iris, y un fondo cálido de vainilla, ámbar y benjuí. Intenso, ideal para otoño e invierno.",
   "acc": [],
   "foto": "4e1e105a65df.avif"
  },
@@ -1269,10 +1266,25 @@
    "Verano",
    "Primavera"
   ],
-  "sal": [],
-  "cor": [],
-  "fon": [],
-  "desc": "",
+  "sal": [
+   "Limón",
+   "Bergamota",
+   "Grosella negra",
+   "Ananá",
+   "Manzana"
+  ],
+  "cor": [
+   "Abedul",
+   "Jazmín",
+   "Rosa"
+  ],
+  "fon": [
+   "Ámbar gris",
+   "Almizcle",
+   "Pachulí",
+   "Vainilla"
+  ],
+  "desc": "Un clásico frutal amaderado: ananá, manzana y cítricos sobre un corazón ahumado de abedul, con fondo de ámbar gris, almizcle y pachulí. Elegante y con mucha presencia, ideal para primavera y verano.",
   "acc": [],
   "foto": "34696.avif"
  },
@@ -1389,7 +1401,7 @@
    "Pachulí",
    "Cashmeran"
   ],
-  "desc": "",
+  "desc": "Frutal y veraniego: ananá, naranja y pomelo, con lavanda, iris y ámbar en el corazón, y un fondo de haba tonka, almizcle y pachulí. Ideal para primavera y verano.",
   "acc": [],
   "foto": "c2cc0bf7347b.avif"
  },
@@ -1449,10 +1461,24 @@
    "Verano",
    "Primavera"
   ],
-  "sal": [],
-  "cor": [],
-  "fon": [],
-  "desc": "",
+  "sal": [
+   "Manzana",
+   "Limón",
+   "Bergamota",
+   "Anís"
+  ],
+  "cor": [
+   "Ciruela",
+   "Azahar",
+   "Cardamomo"
+  ],
+  "fon": [
+   "Musgo",
+   "Ámbar",
+   "Almizcle",
+   "Madera flotante"
+  ],
+  "desc": "La versión más fresca de Hawas: manzana, limón, bergamota y anís, con ciruela, azahar y cardamomo en el corazón y un fondo de musgo, ámbar y maderas. Ideal para el calor, en verano y primavera.",
   "acc": [],
   "foto": "89050.avif"
  },
@@ -1637,7 +1663,7 @@
    "Amberwood",
    "Cedro"
   ],
-  "desc": "",
+  "desc": "Fresco y especiado: cardamomo, pimienta rosa y menta, un corazón de salvia, ananá y notas acuáticas, y un fondo de vainilla, cedro y maderas ambaradas. Ideal para primavera y verano.",
   "acc": [],
   "foto": "dd8d8399b78f.avif"
  },
