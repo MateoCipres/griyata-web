@@ -3,17 +3,33 @@
 Lee solo las hojas publicadas "Catálogo" y "Fotos" (como CSV). Nunca la hoja Stock.
 Si algo falla o la planilla viene vacía, no toca nada: la página queda como estaba.
 """
-import csv, hashlib, io, json, os, re, sys, urllib.request
+import csv, hashlib, io, json, os, re, sys, time, urllib.error, urllib.request
 
 CONFIG = json.load(open('fuente/planilla.json', encoding='utf8'))
 LINEAS = ('MUJER', 'UNISEX', 'HOMBRE')
 FOTOS_DIR = 'fuente/fotos'
+INTENTOS = 3          # si Google tarda o se corta, reintenta antes de rendirse
+ESPERA = (10, 30)     # segundos entre el 1.er y 2.º intento, y entre el 2.º y 3.º
 
 
 def bajar(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (griyata-web)'})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return r.read()
+    for intento in range(1, INTENTOS + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            # 404, 403...: el link está mal, reintentar no sirve. 429 y 5xx son pasajeros.
+            if e.code != 429 and e.code < 500 or intento == INTENTOS:
+                raise
+            motivo = 'HTTP %d' % e.code
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if intento == INTENTOS:
+                raise
+            motivo = getattr(e, 'reason', None) or e
+        espera = ESPERA[intento - 1]
+        print('Falló la descarga (%s), reintento %d de %d en %d s...' % (motivo, intento, INTENTOS - 1, espera))
+        time.sleep(espera)
 
 
 def leer_csv(url_o_archivo):
