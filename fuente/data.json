@@ -1326,44 +1326,6 @@
  },
  {
   "s": "HOMBRE",
-  "n": "Hawas ice",
-  "c": 89269,
-  "t": 107123,
-  "notes": "Manzana · Cardamomo · Musgo",
-  "b": "Rasasi",
-  "img": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.89050.avif",
-  "fam": [
-   "Frescos",
-   "Especiados"
-  ],
-  "ing": "2026-12-09",
-  "est": [
-   "Verano",
-   "Primavera"
-  ],
-  "sal": [
-   "Manzana",
-   "Limón",
-   "Bergamota",
-   "Anís"
-  ],
-  "cor": [
-   "Ciruela",
-   "Azahar",
-   "Cardamomo"
-  ],
-  "fon": [
-   "Musgo",
-   "Ámbar",
-   "Almizcle",
-   "Madera flotante"
-  ],
-  "desc": "La versión más fresca de Hawas: manzana, limón, bergamota y anís, con ciruela, azahar y cardamomo en el corazón y un fondo de musgo, ámbar y maderas. Ideal para el calor, en verano y primavera.",
-  "acc": [],
-  "foto": "89050.avif"
- },
- {
-  "s": "HOMBRE",
   "n": "Hawas tropical",
   "c": 93625,
   "t": 112350,
